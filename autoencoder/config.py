@@ -98,3 +98,53 @@ COLOR_RECON = "#5BBABA"
 COLOR_TRAIN_LOSS = "#888888"
 COLOR_VAL_LOSS = "#003366"
 COLOR_AXIS_FRAME = "#000000"
+
+# AI-READI embedding (read-only data; locations taken from paper1-clinical-profiles/config/paper1.yaml)
+AIREADI_DATA_ENV = "AIREADI_DATA_DIR"
+AIREADI_DATA_DIR_DEFAULT = Path("/home/myriamcharfeddine/CGM/Data")
+AIREADI_PARQUET = "enriched_multimodal/final_multimodal_dataset_20260515_184339.parquet"
+AIREADI_PARQUET_SHA256 = "1ee72b66689d2a7afdbfda5297670b74182c36612c98940e189bcfad0c08e446"
+AIREADI_SPLIT = "experiment_c_split_adapt6h_seed42/split_participants.csv"
+AIREADI_COL_PID = "participant_id"
+AIREADI_COL_TIME = "timestamp_local"
+AIREADI_COL_GLUCOSE = "cgm_glucose_mean"
+AIREADI_COL_TIMEZONE = "timezone"
+AIREADI_COL_STUDY_GROUP = "participants_study_group"
+AIREADI_STUDY_GROUP_TO_STRATUM = {
+    "healthy": "healthy",
+    "pre_diabetes_lifestyle_controlled": "pre_diabetes",
+    "oral_medication_and_or_non_insulin_injectable_medication_controlled": "t2d_oral_non_insulin",
+    "insulin_dependent": "insulin_dependent",
+}
+AIREADI_STRATA = ("healthy", "pre_diabetes", "t2d_oral_non_insulin", "insulin_dependent")
+AIREADI_EXPECTED_STRATUM_N = {"healthy": 564, "pre_diabetes": 405, "t2d_oral_non_insulin": 458, "insulin_dependent": 164}
+STRATUM_DISPLAY = {"healthy": "Healthy", "pre_diabetes": "Prediabetes",
+                   "t2d_oral_non_insulin": "Non-insulin T2D", "insulin_dependent": "Insulin-treated T2D"}
+MIN_VALID_DAYS = 5
+EMBED_SD_DDOF = 1
+DOMAIN_SHIFT_RATIO = 2.0
+HIGH_CORRELATION = 0.7
+IQR_QUANTILES = (0.25, 0.75)
+SMALL_CELL_MAX = 4  # counts of 1 to 4 are shown as "<5" in printed reports (paper1 small-cell policy)
+HASH_CHUNK_BYTES = 1 << 20
+
+AIREADI_OUTPUT_DIR = PROJECT_ROOT / "outputs" / "aireadi"
+AIREADI_FIGURE_DIR = AIREADI_OUTPUT_DIR / "figures"
+AIREADI_EMBEDDINGS_CSV = AIREADI_OUTPUT_DIR / "embeddings.csv"  # variant suffix added: embeddings_primary.csv
+AIREADI_DAYS_CSV = AIREADI_OUTPUT_DIR / "aireadi_days.csv"
+AIREADI_RECON_TABLE_CSV = AIREADI_OUTPUT_DIR / "reconstruction_by_stratum.csv"
+AIREADI_SUMMARY_JSON = AIREADI_OUTPUT_DIR / "embed_summary.json"
+AIREADI_RMSE_FIG = AIREADI_FIGURE_DIR / "reconstruction_rmse_by_stratum.png"
+AIREADI_EXAMPLES_FIG = AIREADI_FIGURE_DIR / "example_days_by_stratum.png"
+AIREADI_RMSE_FIGSIZE = (8, 4.8)
+AIREADI_EXAMPLE_FIGSIZE = (11, 7)
+AIREADI_EXAMPLE_GRID = (2, 2)
+AIREADI_X_LABEL = "Time of day (h)"  # AI-READI days are clock-aligned in each participant's time zone
+COLOR_ENCODER = {"primary": "#003366", "hallbroll": "#5BBABA"}
+REFERENCE_LINESTYLE = "--"
+BOX_WIDTH = 0.7
+
+
+def embeddings_path(variant: str) -> Path:
+    return AIREADI_EMBEDDINGS_CSV.with_name(f"{AIREADI_EMBEDDINGS_CSV.stem}_{variant}{AIREADI_EMBEDDINGS_CSV.suffix}")
+ENCODER_DISPLAY = {"primary": "Primary (all sources)", "hallbroll": "Hall and Broll only"}
