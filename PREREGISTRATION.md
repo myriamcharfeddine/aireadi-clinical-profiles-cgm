@@ -105,3 +105,13 @@ No autoencoder setting is changed after seeing AI-READI downstream results. Any 
 | Date | Deviation | Reason |
 | --- | --- | --- |
 | 2026-12-04 | HOMA-IR replaced by log TG/HDL ratio as insulin resistance target | HOMA is not available in AI-READI |
+| 2026-12-04 | Colas timestamps are rebased to recording start (all begin 2012-01-01 00:00), so Colas windows run 24 h from recording start, not clock midnight. Kept, as section 7 allows ("where timestamps allow") | Found during data preparation, before training |
+| 2026-12-04 | Added a sensitivity encoder trained on Hall and Broll only (clock-aligned days), same configuration and seed. Primary encoder unchanged | Tests whether unaligned Colas windows affect results |
+| 2026-12-04 | AI-READI reconstruction error also reported by glycemic stratum | Pretraining data is mostly non-diabetic (about 27 of 270 participants with T2D) |
+| 2026-12-04 | Divergence defined as train loss above 10 times its first-epoch value | Not defined in the draft; never triggered |
+
+The Colas, sensitivity encoder and AI-READI by-stratum rows above were decided on 2026-12-04 before any training. They were missing from commit 37ab0ee because of a truncated paste and were added after training in this commit.
+
+## 10. Out of scope for the first comparison
+
+GRADE, Framingham, feature documentation, shape-only embeddings, multiple seeds, per-stratum breakdown (only if time allows).
