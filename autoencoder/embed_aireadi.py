@@ -8,7 +8,6 @@ Writes only to config.AIREADI_OUTPUT_DIR (gitignored). Exit code 1 means DOMAIN 
 """
 import hashlib
 import json
-import os
 import sys
 
 import numpy as np
@@ -171,7 +170,7 @@ def plot_examples(day_table: pd.DataFrame, x_mgdl: np.ndarray, mask: np.ndarray,
 
 
 def main() -> int:
-    data_dir = C.Path(os.environ.get(C.AIREADI_DATA_ENV, C.AIREADI_DATA_DIR_DEFAULT))
+    data_dir = C.aireadi_data_dir()
     C.AIREADI_FIGURE_DIR.mkdir(parents=True, exist_ok=True)
     torch.manual_seed(C.SEED)
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")

@@ -7,8 +7,8 @@ Pretrains the pre-registered 1D convolutional autoencoder (see `../PREREGISTRATI
 - `model.py`: the autoencoder (2 x 96 input, latent 32), masked MSE, and `encode(model, x_norm, mask)` for reuse on AI-READI.
 - `train_autoencoder.py`: AdamW training with early stopping on validation masked MSE, deterministic, seed 2026; halts on NaN, divergence or failure to beat the per-day mean baseline; writes the loss curve and reconstruction figures.
 
-Run from the project root with the `ssmcgm` conda env (torch, pandas, matplotlib, seaborn):
-`python -m autoencoder.prepare_glucobench`, then `python -m autoencoder.train_autoencoder --variant primary` and `--variant hallbroll`.
+Run from the cgm-autoencoder folder with the `ssmcgm` conda env (torch, pandas, matplotlib, seaborn), after setting `GLUCOBENCH_DIR` (the GlucoBench clone) and, for the embedding step, `AIREADI_DATA_DIR` (as in paper1):
+`python -m autoencoder.prepare_glucobench`, then `python -m autoencoder.train_autoencoder --variant primary` and `--variant hallbroll`, then `python -m autoencoder.embed_aireadi` (frozen encoders, outputs in the gitignored `outputs/aireadi/`).
 
 Outputs go to the gitignored `outputs/autoencoder/`: `glucobench_days.npz`, `day_index.csv`, `norm_stats.json`, `prep_summary.json`, `ae_seed2026.pt` (weights with config and norm stats embedded), `train_log.csv`, `train_summary.json` and `figures/`. The sensitivity encoder writes the same files with the suffix `_hallbroll`.
 

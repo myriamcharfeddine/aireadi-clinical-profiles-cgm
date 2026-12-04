@@ -1,9 +1,11 @@
 """All constants for the GlucoBench autoencoder: paths, thresholds, seeds, model, training, figures."""
+import os
 from pathlib import Path
 
 # Paths
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
-GLUCOBENCH_RAW_DIR = Path("/home/myriamcharfeddine/CGM/Data/GlucoBench-main/raw_data")  # read-only
+GLUCOBENCH_ENV = "GLUCOBENCH_DIR"  # folder of the GlucoBench clone (read-only); its raw_data/ holds the CSVs
+GLUCOBENCH_RAW_SUBDIR = "raw_data"
 OUTPUT_DIR = PROJECT_ROOT / "outputs" / "autoencoder"
 FIGURE_DIR = OUTPUT_DIR / "figures"
 DAYS_NPZ = OUTPUT_DIR / "glucobench_days.npz"
@@ -101,7 +103,6 @@ COLOR_AXIS_FRAME = "#000000"
 
 # AI-READI embedding (read-only data; locations taken from paper1-clinical-profiles/config/paper1.yaml)
 AIREADI_DATA_ENV = "AIREADI_DATA_DIR"
-AIREADI_DATA_DIR_DEFAULT = Path("/home/myriamcharfeddine/CGM/Data")
 AIREADI_PARQUET = "enriched_multimodal/final_multimodal_dataset_20260515_184339.parquet"
 AIREADI_PARQUET_SHA256 = "1ee72b66689d2a7afdbfda5297670b74182c36612c98940e189bcfad0c08e446"
 AIREADI_SPLIT = "experiment_c_split_adapt6h_seed42/split_participants.csv"
@@ -148,3 +149,19 @@ BOX_WIDTH = 0.7
 def embeddings_path(variant: str) -> Path:
     return AIREADI_EMBEDDINGS_CSV.with_name(f"{AIREADI_EMBEDDINGS_CSV.stem}_{variant}{AIREADI_EMBEDDINGS_CSV.suffix}")
 ENCODER_DISPLAY = {"primary": "Primary (all sources)", "hallbroll": "Hall and Broll only"}
+
+
+def env_dir(name: str) -> Path:
+    """A data folder given by an environment variable (no machine-specific paths in the code)."""
+    value = os.environ.get(name)
+    if not value:
+        raise RuntimeError(f"Set {name}: see autoencoder/README.md")
+    return Path(value).expanduser()
+
+
+def glucobench_raw_dir() -> Path:
+    return env_dir(GLUCOBENCH_ENV) / GLUCOBENCH_RAW_SUBDIR
+
+
+def aireadi_data_dir() -> Path:
+    return env_dir(AIREADI_DATA_ENV)

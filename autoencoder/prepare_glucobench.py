@@ -14,7 +14,7 @@ from autoencoder import config as C
 
 def load_source(source: str, file_name: str) -> tuple[pd.DataFrame, dict]:
     """Read id, time, gl; prefix ids; drop missing gl; average duplicates; clip; bin to 15 min."""
-    raw = pd.read_csv(C.GLUCOBENCH_RAW_DIR / file_name, usecols=C.RAW_COLUMNS, dtype={"id": str})
+    raw = pd.read_csv(C.glucobench_raw_dir() / file_name, usecols=C.RAW_COLUMNS, dtype={"id": str})
     log = {"file": file_name, "raw_rows": len(raw), "raw_participants": int(raw["id"].nunique())}
 
     raw["id"] = source + C.ID_SEPARATOR + raw["id"].astype(str).str.strip()
