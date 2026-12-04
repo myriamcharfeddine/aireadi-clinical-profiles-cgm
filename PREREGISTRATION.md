@@ -135,3 +135,48 @@ Decided on 2026-12-04 AFTER seeing the comparison results. Sensitivity and explo
 ## 10. Out of scope for the first comparison
 
 GRADE, Framingham, feature documentation, shape-only embeddings, multiple seeds, per-stratum breakdown (only if time allows).
+
+## 11. GRADE external validation
+
+Committed 2026-12-04, after the AI-READI comparison and after a GRADE inventory and quality check (file
+structure, counts, CGM wear and capture distributions, recomputation of the provided CGM summary metrics;
+no outcome comparison, no feature set evaluated), and before the GRADE analysis dataset was built.
+
+**Populations**
+- Primary: glimepiride, liraglutide and sitagliptin arms pooled.
+- Secondary: glargine arm separately.
+- Per-arm results are descriptive.
+
+**CGM**
+- Clip to 40 to 400 mg/dL; 15 min bins (floor); midnight-to-midnight days on local time.
+- A valid day has at least 68 of 96 slots observed; participants need at least 5 valid days.
+- Encoders frozen, never retrained or tuned on GRADE.
+
+**Handcrafted features**
+- Paper 1 set computed at 15 min sampling.
+- MAGE moving-average windows rescaled to 2 and 11 readings; coverage floor rescaled to 333 readings.
+- No time zone conversion (GRADE times are local).
+
+**Labs**
+- Nearest CGM: the _cgmvisit columns; triglycerides and HDL from grade_repeated within 60 days of CGM start.
+- Waist-to-hip ratio: nearest annual (G44) measurement from the GRADE_V1 raw annual.csv.
+
+**Primary target**
+- C1–C3 by the Paper 1 recipe (6 variables, k = 3, iterative imputation), refit within each training fold,
+  cluster numbering aligned by Hungarian matching to a full-sample reference fit.
+- Sensitivity: profiles without waist-to-hip ratio.
+
+**Secondary targets**
+- Ahlqvist-like clusters (k = 4; age at diagnosis, BMI, HbA1c, HOMA1-B and HOMA1-IR C-peptide versions, all at
+  baseline; no GAD), refit and aligned the same way.
+- Continuous: BMI, log triglycerides, HDL, log TG/HDL, C-peptide, HbA1c (sanity).
+
+**Feature sets:** F0 to F3 and both encoders, as in AI-READI.
+
+**Evaluation**
+- 5-fold participant-level CV repeated 20 times (seeds 2026 to 2045) from the start, stratified by arm and profile.
+- Primary metric: per-fold-mean balanced accuracy.
+- Same models, grids, bootstrap and +0.03 rule as in AI-READI.
+- Primary contrasts F3 vs F1, F2 vs F1 and F2 vs F0, reported as the median and the 2.5th to 97.5th percentile across repeats.
+
+**Domain check:** GRADE reconstruction error by arm vs GlucoBench validation error; a ratio above 2 is flagged and nothing is retuned.
