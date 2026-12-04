@@ -128,6 +128,7 @@ Rows above decided on 2026-12-04 after embedding but before any downstream model
 | 2026-12-04 | Per-fold C1–C3 labels aligned to the paper's frozen centroids by Hungarian matching on centroid distance (renumbering only, no refit), then pooled metrics recomputed | Cluster numbering by mean HbA1c flipped across folds |
 | 2026-12-04 | Balanced accuracy also reported as the mean of per-fold values | Invariant to cluster numbering |
 | 2026-12-04 | Exploratory: age, C-peptide and waist-to-hip ratio predicted within non-insulin T2D with F0 to F3 | Profile inputs not covered by the secondary targets; checks where the C1–C3 signal comes from |
+| 2026-12-04 | Repeated cross-validation: 20 repeats of the 5-fold design (seeds 2026 to 2045), C1–C3 refit and aligned per fold, F0 to F3 for both encoders, C1–C3 only | Fold-to-fold spread was large in the single split |
 
 Decided on 2026-12-04 AFTER seeing the comparison results. Sensitivity and exploratory only.
 
