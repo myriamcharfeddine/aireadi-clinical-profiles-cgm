@@ -112,6 +112,17 @@ No autoencoder setting is changed after seeing AI-READI downstream results. Any 
 
 The Colas, sensitivity encoder and AI-READI by-stratum rows above were decided on 2026-12-04 before any training. They were missing from commit 37ab0ee because of a truncated paste and were added after training in this commit.
 
+| Date | Deviation | Reason |
+| --- | --- | --- |
+| 2026-12-04 | Folds stratified using the paper's C1–C3 labels; labels refit per training fold for evaluation; per-fold agreement with paper labels reported | Stratification only balances folds and fits no model |
+| 2026-12-04 | Logistic regression uses class_weight="balanced"; C chosen by inner-CV balanced accuracy, alpha by squared error | Not specified in the draft; matches paper1 |
+| 2026-12-04 | F0 uses paper1's mean_glucose from the F1 feature table | Makes F0 a strict subset of F1 |
+| 2026-12-04 | Secondary targets pooled across all strata with no stratum covariate (primary); also reported within non-insulin T2D (descriptive) | Pooled R² partly reflects between-stratum differences |
+| 2026-12-04 | Lab values dated after the last CGM reading set to missing | Matches paper1 |
+| 2026-12-04 | Bootstrap seed 2026, percentile CIs, shared resample indices for paired contrasts, resamples that lose a class skipped | Not specified in the draft |
+
+Rows above decided on 2026-12-04 after embedding but before any downstream model was fit.
+
 ## 10. Out of scope for the first comparison
 
 GRADE, Framingham, feature documentation, shape-only embeddings, multiple seeds, per-stratum breakdown (only if time allows).
