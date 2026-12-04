@@ -1,0 +1,3 @@
+outputs/autoencoder/
+__pycache__/
+*.pyc
