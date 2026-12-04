@@ -21,9 +21,13 @@ def repo_files(suffixes: tuple[str, ...] | None = None) -> list[Path]:
     return [p for p in files if suffixes is None or p.suffix in suffixes]
 
 
+TORCH_ALLOWED = {"cgm-autoencoder"}  # the GlucoBench autoencoder project; Paper 1 analyses stay torch-free
+
+
 def test_no_torch_import():
     pattern = re.compile(r"^\s*(import torch|from torch)", re.M)
-    assert not [p for p in repo_files((".py",)) if pattern.search(p.read_text())]
+    files = [p for p in repo_files((".py",)) if not TORCH_ALLOWED.intersection(p.relative_to(ROOT).parts)]
+    assert not [p for p in files if pattern.search(p.read_text())]
 
 
 def test_no_absolute_paths_in_code():
