@@ -1,0 +1,29 @@
+# Analysis 07b: post-results sensitivity and exploratory analyses for analysis 07.
+# Logged in cgm-autoencoder/PREREGISTRATION.md as decided AFTER seeing the comparison results.
+# Design, folds, models and bootstrap settings are those of config/embedding_comparison.yaml.
+
+outputs:
+  restricted_subdir: embedding_comparison
+  aggregate_prefix: embedding_comparison_sensitivity
+  numbers_name: 07b_embedding_comparison_sensitivity
+  oof_profiles_file: oof_profiles.csv
+  folds_file: folds.csv
+  alignment_file: fold_alignment_unmasked.csv
+  oof_exploratory_file: oof_exploratory.csv
+
+alignment:
+  method: hungarian_on_centroid_distance   # in each fold's standardized space, paper centroids mapped into it
+  space: fold                              # paper centroids: unscale, undo paper log1p, apply fold log1p and scaling
+
+contrasts:               # [better, reference] for the aligned and per-fold-mean balanced accuracy
+  - [F2, F1]
+  - [F3, F1]
+  - [F2, F0]
+  - [F2_hallbroll, F1]
+  - [F3_hallbroll, F1]
+  - [F2_hallbroll, F0]
+
+exploratory_targets:     # within non-insulin T2D, untransformed
+  age: {column: participants_age, label: Age}
+  c_peptide: {column: c_peptide_ngml_baseline, label: C-peptide}
+  waist_to_hip: {column: waist_to_hip_ratio_baseline, label: Waist-to-hip ratio}

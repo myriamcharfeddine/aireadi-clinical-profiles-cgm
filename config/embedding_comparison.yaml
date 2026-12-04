@@ -1,0 +1,85 @@
+# Analysis 07: pre-registered comparison of CGM feature sets F0 to F3 (autoencoder embeddings vs handcrafted).
+# Binding design: cgm-autoencoder/PREREGISTRATION.md, sections 2 to 6 and the deviations log.
+# Paths are relative to the repository's restricted/ folder (gitignored).
+
+inputs:
+  embeddings_dir: autoencoder_embeddings
+  embeddings:
+    primary: {file: embeddings_primary.csv, sha256: 6c55e1da6a2f993b8b3666a5b794ba92ea56fe96478794435e82d541e6bd91a0}
+    hallbroll: {file: embeddings_hallbroll.csv, sha256: c0e60ffe68de27d80c9b689bc1cc0b1d9545601c53d4a5068998ee64c6e86c65}
+  handcrafted: pooled_features_window_full   # restricted parquet written by analysis 04
+  paper_labels: profile_labels               # restricted parquet written by analysis 01
+  stratum_column: glycemic_stratum
+  n_valid_days_column: n_valid_days
+  expected_participants: 1580
+  expected_primary_n: 454
+
+outputs:
+  restricted_subdir: embedding_comparison
+  figures_subdir: figures
+  aggregate_prefix: embedding_comparison
+  numbers_name: 07_embedding_comparison
+
+design:
+  seed: 2026
+  n_folds: 5
+  inner_folds: 3
+  logistic_c_grid: [0.01, 0.1, 1.0, 10.0]
+  ridge_alpha_grid: [0.1, 1.0, 10.0, 100.0]
+  logistic_max_iter: 2000
+  class_weight: balanced
+  n_bootstrap: 2000
+  ci_tails: [2.5, 97.5]
+  profile_n_classes: 3
+
+feature_sets:            # id, description; F2 and F3 use the primary encoder, *_hallbroll are sensitivity only
+  F0: Mean glucose only (paper1 mean_glucose)
+  F1: Handcrafted, extended window_full (paper1 pipeline, refit per fold)
+  F2: Autoencoder embedding, primary encoder
+  F3: F1 plus F2
+  F2_hallbroll: Autoencoder embedding, Hall and Broll encoder (sensitivity)
+  F3_hallbroll: F1 plus F2_hallbroll (sensitivity)
+f0_column: mean_glucose
+sensitivity_sets: [F2_hallbroll, F3_hallbroll]
+
+targets:                 # name, source column, transform; hba1c is a sanity target only
+  bmi: {column: bmi_baseline, transform: none, label: BMI}
+  log_tg: {column: triglycerides_mgdl_baseline, transform: log, label: log triglycerides}
+  hdl: {column: hdl_cholesterol_mgdl_baseline, transform: none, label: HDL cholesterol}
+  log_tg_hdl: {column: tg_hdl_ratio, transform: log, label: log TG/HDL ratio}
+  hba1c: {column: hba1c_percent_baseline, transform: none, label: HbA1c (sanity)}
+sanity_targets: [hba1c]
+
+contrasts:               # [better, reference]; primary ones decide the verdict on C1 to C3 balanced accuracy
+  primary: [[F2, F1], [F3, F1]]
+  glycemia: [[F2, F0]]
+  descriptive: [[F1, F0], [F3, F2]]
+  sensitivity: [[F2_hallbroll, F1], [F3_hallbroll, F1], [F2_hallbroll, F0]]
+
+criteria:                # section 6
+  balanced_accuracy_gain: 0.03
+  r2_gain: 0.02
+  ci_lower_above: 0.0
+
+small_cell_max: 4
+
+figures:
+  dpi: 200
+  font_family: sans-serif
+  title_weight: bold
+  frame_color: "#000000"
+  frame_linewidth: 1.0
+  metric_figsize: [7.5, 4.5]
+  r2_figsize: [11, 6]
+  contrast_figsize: [8, 5]
+  marker_size: 6
+  capsize: 3
+  reference_linestyle: "--"
+  colors:
+    F0: "#888888"
+    F1: "#000000"
+    F2: "#003366"
+    F3: "#5BBABA"
+    F2_hallbroll: "#7A9CC6"
+    F3_hallbroll: "#A9D9D9"
+    threshold: "#C0392B"

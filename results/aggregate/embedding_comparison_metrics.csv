@@ -1,0 +1,133 @@
+task,population,target,feature_set,metric,value,ci_low,ci_high,n,n_resamples_used,n_resamples_skipped
+profiles,t2d_oral_non_insulin,C1 to C3,F0,balanced_accuracy,0.420030780308469,0.37821235416168064,0.46036874052666804,454,2000,0
+profiles,t2d_oral_non_insulin,C1 to C3,F0,macro_auroc,0.6117914999026114,0.5730310380032155,0.6499080486166796,454,2000,0
+profiles,t2d_oral_non_insulin,C1 to C3,F1,balanced_accuracy,0.4364645014916027,0.3904706904314463,0.481462208307927,454,2000,0
+profiles,t2d_oral_non_insulin,C1 to C3,F1,macro_auroc,0.6501876686674464,0.6126178877708254,0.685280294679054,454,2000,0
+profiles,t2d_oral_non_insulin,C1 to C3,F2,balanced_accuracy,0.475089427038032,0.4272875270908406,0.520387394385913,454,2000,0
+profiles,t2d_oral_non_insulin,C1 to C3,F2,macro_auroc,0.6683275153530991,0.6292736902373922,0.7060895472647764,454,2000,0
+profiles,t2d_oral_non_insulin,C1 to C3,F3,balanced_accuracy,0.4915756235066692,0.44448657792359586,0.5386158972099641,454,2000,0
+profiles,t2d_oral_non_insulin,C1 to C3,F3,macro_auroc,0.6773130209105857,0.6388105979671547,0.7156589199441916,454,2000,0
+profiles,t2d_oral_non_insulin,C1 to C3,F2_hallbroll,balanced_accuracy,0.45430230164974894,0.41012290490243286,0.49974692011741784,454,2000,0
+profiles,t2d_oral_non_insulin,C1 to C3,F2_hallbroll,macro_auroc,0.6431753248511082,0.6064178997080844,0.6789087944914637,454,2000,0
+profiles,t2d_oral_non_insulin,C1 to C3,F3_hallbroll,balanced_accuracy,0.45629830963378093,0.4113758138073793,0.4990856117587382,454,2000,0
+profiles,t2d_oral_non_insulin,C1 to C3,F3_hallbroll,macro_auroc,0.6700512891158299,0.6351312224347186,0.7041680193950841,454,2000,0
+secondary pooled (pre-registered),all strata,bmi,F0,r2,0.012299576813637025,-0.0009742338257033244,0.026150790677501482,1577,2000,0
+secondary pooled (pre-registered),all strata,bmi,F0,mae,5.409344947104321,5.174595785999495,5.637625349298552,1577,2000,0
+secondary pooled (pre-registered),all strata,bmi,F1,r2,0.07612464734298996,0.04217121628501837,0.10756892554711742,1577,2000,0
+secondary pooled (pre-registered),all strata,bmi,F1,mae,5.1616533291208455,4.945222570310914,5.38637045461705,1577,2000,0
+secondary pooled (pre-registered),all strata,bmi,F2,r2,0.06840335283113075,0.030172435953627945,0.10367717155332916,1577,2000,0
+secondary pooled (pre-registered),all strata,bmi,F2,mae,5.171089418992318,4.948609873582495,5.401565746506788,1577,2000,0
+secondary pooled (pre-registered),all strata,bmi,F3,r2,0.07733777097924555,0.03804620098837937,0.11377947725969663,1577,2000,0
+secondary pooled (pre-registered),all strata,bmi,F3,mae,5.1406828381223955,4.919831509713992,5.369739502511151,1577,2000,0
+secondary pooled (pre-registered),all strata,bmi,F2_hallbroll,r2,0.06563784340097767,0.028629178336893657,0.10107854338962513,1577,2000,0
+secondary pooled (pre-registered),all strata,bmi,F2_hallbroll,mae,5.178203990928983,4.959345539497567,5.4012820878267735,1577,2000,0
+secondary pooled (pre-registered),all strata,bmi,F3_hallbroll,r2,0.07507671019078377,0.03696481791316983,0.11107130432608747,1577,2000,0
+secondary pooled (pre-registered),all strata,bmi,F3_hallbroll,mae,5.155282636395474,4.939765627587651,5.386637417818734,1577,2000,0
+secondary pooled (pre-registered),all strata,log_tg,F0,r2,0.04619602499233133,0.022849596832601113,0.06764995940573375,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg,F0,mae,0.40989722775114634,0.3956214227080618,0.4253285416662457,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg,F1,r2,0.05165661367692442,0.019987976632629162,0.07919054337881312,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg,F1,mae,0.40670373446052926,0.39202298200043795,0.4215372786900406,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg,F2,r2,0.008953504216493324,-0.02466809826847315,0.03887609647125009,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg,F2,mae,0.41532582086175396,0.40072215063598826,0.43080055538767925,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg,F3,r2,0.013622188815440639,-0.02101147999135512,0.04485679057765336,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg,F3,mae,0.4132762340258255,0.3983734866783447,0.4288097098475055,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg,F2_hallbroll,r2,0.03556287830283256,0.0019883488772621753,0.06652468301468115,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg,F2_hallbroll,mae,0.4107329147148659,0.3960664707174837,0.4257375303285537,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg,F3_hallbroll,r2,0.03904706377026246,0.00397585727252299,0.07046211325071167,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg,F3_hallbroll,mae,0.40999156007395376,0.39538229879305264,0.42488984956446335,1513,2000,0
+secondary pooled (pre-registered),all strata,hdl,F0,r2,0.05517496072604111,0.03276151003618964,0.07622676584530903,1513,2000,0
+secondary pooled (pre-registered),all strata,hdl,F0,mae,12.219349880185838,11.730755183903334,12.706095996002805,1513,2000,0
+secondary pooled (pre-registered),all strata,hdl,F1,r2,0.12168438585894426,0.08733891840842961,0.15496593812055584,1513,2000,0
+secondary pooled (pre-registered),all strata,hdl,F1,mae,11.654919119689845,11.162999481589656,12.143136109515824,1513,2000,0
+secondary pooled (pre-registered),all strata,hdl,F2,r2,0.07985147778681523,0.047686215457086116,0.11072735457711892,1513,2000,0
+secondary pooled (pre-registered),all strata,hdl,F2,mae,11.933209018368842,11.421541518049946,12.413307809046088,1513,2000,0
+secondary pooled (pre-registered),all strata,hdl,F3,r2,0.10358929867201105,0.06946957709734346,0.13578795801665183,1513,2000,0
+secondary pooled (pre-registered),all strata,hdl,F3,mae,11.754236532656927,11.238147848555986,12.226941580291731,1513,2000,0
+secondary pooled (pre-registered),all strata,hdl,F2_hallbroll,r2,0.08682816124689785,0.05272755058328908,0.1193853805618141,1513,2000,0
+secondary pooled (pre-registered),all strata,hdl,F2_hallbroll,mae,11.825012337955659,11.319562206467857,12.316031719379136,1513,2000,0
+secondary pooled (pre-registered),all strata,hdl,F3_hallbroll,r2,0.10584664619876893,0.06909006230093795,0.13995065899791667,1513,2000,0
+secondary pooled (pre-registered),all strata,hdl,F3_hallbroll,mae,11.715499549462763,11.204978630438465,12.203183737195623,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg_hdl,F0,r2,0.0714202568738731,0.04352266263761211,0.09742037101970538,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg_hdl,F0,mae,0.5265348455729016,0.5071807627885628,0.5461213013228312,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg_hdl,F1,r2,0.09938278430239789,0.06451321815137888,0.13133135090170744,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg_hdl,F1,mae,0.5160944548002994,0.4967370143707154,0.5356368573674554,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg_hdl,F2,r2,0.04062662355725044,0.004003763135952041,0.07378739698839136,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg_hdl,F2,mae,0.53568643411089,0.5154694602726756,0.5554464174429564,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg_hdl,F3,r2,0.060400169190167996,0.023184620421624315,0.09591791286766183,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg_hdl,F3,mae,0.5285828888049725,0.5088213456113928,0.5486035731725016,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg_hdl,F2_hallbroll,r2,0.06947865992530677,0.032192233942195225,0.10215761594660447,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg_hdl,F2_hallbroll,mae,0.5280587705084173,0.5080875610944531,0.5469321101805348,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg_hdl,F3_hallbroll,r2,0.08413784711081507,0.04668834095719166,0.11800787496279071,1513,2000,0
+secondary pooled (pre-registered),all strata,log_tg_hdl,F3_hallbroll,mae,0.5241982288730482,0.5043838162351104,0.5431794067962812,1513,2000,0
+secondary pooled (pre-registered),all strata,hba1c,F0,r2,0.5689525452267186,0.5115488946295612,0.6237021546200332,1501,2000,0
+secondary pooled (pre-registered),all strata,hba1c,F0,mae,0.4099023277248372,0.38567141678719397,0.4358500660744015,1501,2000,0
+secondary pooled (pre-registered),all strata,hba1c,F1,r2,0.6116987636909772,0.5509166989126743,0.6699228560465419,1501,2000,0
+secondary pooled (pre-registered),all strata,hba1c,F1,mae,0.3762788614873559,0.35330896826972763,0.40059308113770464,1501,2000,0
+secondary pooled (pre-registered),all strata,hba1c,F2,r2,0.5923699355485161,0.5333481120044443,0.6462282446405946,1501,2000,0
+secondary pooled (pre-registered),all strata,hba1c,F2,mae,0.3941283390322076,0.3703987343370551,0.41961884502564734,1501,2000,0
+secondary pooled (pre-registered),all strata,hba1c,F3,r2,0.6062886434707623,0.5463450308010422,0.6603915804246107,1501,2000,0
+secondary pooled (pre-registered),all strata,hba1c,F3,mae,0.38728824187605954,0.36436075895709935,0.411852331166556,1501,2000,0
+secondary pooled (pre-registered),all strata,hba1c,F2_hallbroll,r2,0.5979818600131183,0.5415336253180457,0.650063839480168,1501,2000,0
+secondary pooled (pre-registered),all strata,hba1c,F2_hallbroll,mae,0.39119059018176144,0.36821300118426664,0.41572321456080613,1501,2000,0
+secondary pooled (pre-registered),all strata,hba1c,F3_hallbroll,r2,0.6108160258611072,0.5525287250904058,0.6649493606847492,1501,2000,0
+secondary pooled (pre-registered),all strata,hba1c,F3_hallbroll,mae,0.3825650433553849,0.3597184792408638,0.4065040792373501,1501,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,bmi,F0,r2,-0.005225308082064117,-0.018918504592781993,0.0013681166755176448,454,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,bmi,F0,mae,5.348127929457842,4.98211423822579,5.750218074606772,454,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,bmi,F1,r2,0.06215066608975739,0.012995040390106053,0.10519182610694607,454,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,bmi,F1,mae,5.2027968116881524,4.849217739036821,5.567668309170515,454,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,bmi,F2,r2,0.050738277342907256,-0.020231438640921712,0.1083408979433861,454,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,bmi,F2,mae,5.270656017350631,4.917993219249417,5.6347575114064,454,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,bmi,F3,r2,0.06130479984448656,-0.013867528811806928,0.12220813134506979,454,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,bmi,F3,mae,5.249242276383688,4.894060055766468,5.6085512312191375,454,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,bmi,F2_hallbroll,r2,0.027492268818682608,-0.03672260301111903,0.08233166003582731,454,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,bmi,F2_hallbroll,mae,5.3045744820280945,4.936320536073879,5.668526941424111,454,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,bmi,F3_hallbroll,r2,0.03543913861686743,-0.03311250150230559,0.09319344171996317,454,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,bmi,F3_hallbroll,mae,5.278781235426963,4.911369144174989,5.643426989588302,454,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg,F0,r2,0.022704351787222965,-0.01995050109106188,0.05407756413740495,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg,F0,mae,0.41144175791769855,0.3838784063961315,0.44113438714324404,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg,F1,r2,0.008691583557724925,-0.05284219322061827,0.059370266995842386,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg,F1,mae,0.40846480044815003,0.37798148485392125,0.4396340830047922,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg,F2,r2,-0.04029962092366901,-0.12729990300322117,0.03285848709020482,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg,F2,mae,0.4189680680149314,0.38861578340892144,0.4512119817873753,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg,F3,r2,-0.04422704790044496,-0.13773512127014928,0.03392268705506822,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg,F3,mae,0.41723345689082986,0.38545272662758834,0.4498217936134102,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg,F2_hallbroll,r2,-0.027506057927000116,-0.10992485351210554,0.04387865676618757,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg,F2_hallbroll,mae,0.4167372495252568,0.38602555696815655,0.44824565190657667,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg,F3_hallbroll,r2,-0.027061702461947057,-0.11197744398661016,0.04699367528979046,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg,F3_hallbroll,mae,0.41563182612813365,0.38465673101751185,0.4477273744373901,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hdl,F0,r2,0.012543723162078968,-0.015335877425181032,0.032616254542793724,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hdl,F0,mae,10.83401763220254,10.018547721557239,11.707394792092858,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hdl,F1,r2,0.046384753282052715,-0.0006415746263762178,0.08706302648102915,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hdl,F1,mae,10.516086730262765,9.691954690423849,11.374769478150863,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hdl,F2,r2,-0.014409602276697298,-0.08459799651613163,0.04668883098282307,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hdl,F2,mae,10.852569904643685,10.0194365694198,11.770145148077313,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hdl,F3,r2,-0.014204355041559147,-0.08598856458240645,0.05206513882795242,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hdl,F3,mae,10.888792482454544,10.055587879523037,11.766141473500983,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hdl,F2_hallbroll,r2,-0.012339485042158094,-0.08602963356843962,0.05071830779892232,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hdl,F2_hallbroll,mae,10.800983476006898,9.952890300537616,11.711841278347281,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hdl,F3_hallbroll,r2,-0.005932147312968761,-0.0778428907714888,0.060312265457339136,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hdl,F3_hallbroll,mae,10.811742450160548,9.965311630452216,11.71294376326286,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg_hdl,F0,r2,0.03447480273931036,-0.01048179666997313,0.06863480066795687,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg_hdl,F0,mae,0.5224304099608744,0.48435970713944254,0.5602364676208137,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg_hdl,F1,r2,0.03016028270062543,-0.03685539726282727,0.0846654429615286,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg_hdl,F1,mae,0.5170810995933491,0.47899461793055687,0.5550935512632551,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg_hdl,F2,r2,-0.014092019451005022,-0.10688783784269532,0.05694655327563015,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg_hdl,F2,mae,0.5278154996728441,0.4887074143855938,0.5662896137673327,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg_hdl,F3,r2,-0.018969163055973848,-0.11526568739832597,0.05825145561641141,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg_hdl,F3,mae,0.5249398042685931,0.48454978956606015,0.5642434361662405,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg_hdl,F2_hallbroll,r2,-0.007975211371848534,-0.09542102177014336,0.06506049708137429,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg_hdl,F2_hallbroll,mae,0.5261559667626218,0.4873134908404879,0.5644300580198285,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg_hdl,F3_hallbroll,r2,-0.005324179931395667,-0.09181248709462494,0.06953891912646372,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,log_tg_hdl,F3_hallbroll,mae,0.5233254470790751,0.48396374230913786,0.562721501290714,431,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hba1c,F0,r2,0.5809540100757928,0.46204355820962456,0.6653802022163995,425,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hba1c,F0,mae,0.45742082170313486,0.41684640148632995,0.501125539183138,425,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hba1c,F1,r2,0.6041535753296969,0.47835156402108975,0.6953921716863413,425,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hba1c,F1,mae,0.4289473766041819,0.3883308754350923,0.4724917599300195,425,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hba1c,F2,r2,0.5452961506959166,0.4213540793786064,0.633441304793614,425,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hba1c,F2,mae,0.4754598086754719,0.43354170312417595,0.5209637141993336,425,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hba1c,F3,r2,0.5670143140548243,0.44022299162745704,0.6581046199717847,425,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hba1c,F3,mae,0.46107103283603296,0.41904649255019344,0.5055379403197663,425,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hba1c,F2_hallbroll,r2,0.5533053936977135,0.4305682145361222,0.6408011573579295,425,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hba1c,F2_hallbroll,mae,0.4629584101595348,0.4201021472766388,0.5077855225291592,425,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hba1c,F3_hallbroll,r2,0.5760689164272315,0.44789469246460933,0.6658313850419886,425,2000,0
+secondary within non-insulin T2D (descriptive),t2d_oral_non_insulin,hba1c,F3_hallbroll,mae,0.4499259303879104,0.4068964361989036,0.49436426285842344,425,2000,0
