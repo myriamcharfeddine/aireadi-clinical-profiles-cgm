@@ -1,0 +1,19 @@
+# Analysis 07c: repeated cross-validation robustness check for C1 to C3 (post-results, logged in
+# cgm-autoencoder/PREREGISTRATION.md). Models, grids, inner CV and alignment are those of analyses 07 and 07b;
+# only the outer fold seed changes between repeats.
+
+seed_start: 2026
+n_repeats: 20            # outer fold seeds 2026 to 2045
+gain_threshold: 0.03     # section 6 balanced accuracy gain, used for the share of repeats above it
+percentiles: [2.5, 50.0, 97.5]
+contrasts:               # [better, reference]
+  - [F2, F1]
+  - [F3, F1]
+  - [F2, F0]
+  - [F2_hallbroll, F1]
+  - [F3_hallbroll, F1]
+  - [F2_hallbroll, F0]
+
+outputs:
+  aggregate_prefix: embedding_comparison_repeated_cv
+  numbers_name: 07c_embedding_comparison_repeated_cv

@@ -1,0 +1,4 @@
+outputs/autoencoder/
+__pycache__/
+*.pyc
+outputs/aireadi/

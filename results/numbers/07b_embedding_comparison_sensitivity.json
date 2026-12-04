@@ -1,0 +1,266 @@
+{
+  "alignment": [
+    {
+      "agreement_heldout_after": 0.9555555555555556,
+      "agreement_heldout_before": 0.9555555555555556,
+      "fold": 1,
+      "fold_label": "C1",
+      "identity": true,
+      "matched_distance": 0.14950434295260837,
+      "n_test": 90,
+      "paper_label": "C1"
+    },
+    {
+      "agreement_heldout_after": 0.9555555555555556,
+      "agreement_heldout_before": 0.9555555555555556,
+      "fold": 1,
+      "fold_label": "C2",
+      "identity": true,
+      "matched_distance": 0.3610055885216657,
+      "n_test": 90,
+      "paper_label": "C2"
+    },
+    {
+      "agreement_heldout_after": 0.9555555555555556,
+      "agreement_heldout_before": 0.9555555555555556,
+      "fold": 1,
+      "fold_label": "C3",
+      "identity": true,
+      "matched_distance": 0.1818315869157978,
+      "n_test": 90,
+      "paper_label": "C3"
+    },
+    {
+      "agreement_heldout_after": 0.967032967032967,
+      "agreement_heldout_before": 0.45054945054945056,
+      "fold": 2,
+      "fold_label": "C1",
+      "identity": true,
+      "matched_distance": 0.10598933870675127,
+      "n_test": 91,
+      "paper_label": "C1"
+    },
+    {
+      "agreement_heldout_after": 0.967032967032967,
+      "agreement_heldout_before": 0.45054945054945056,
+      "fold": 2,
+      "fold_label": "C2",
+      "identity": false,
+      "matched_distance": 0.17093539650658618,
+      "n_test": 91,
+      "paper_label": "C3"
+    },
+    {
+      "agreement_heldout_after": 0.967032967032967,
+      "agreement_heldout_before": 0.45054945054945056,
+      "fold": 2,
+      "fold_label": "C3",
+      "identity": false,
+      "matched_distance": 0.48810642567325496,
+      "n_test": 91,
+      "paper_label": "C2"
+    },
+    {
+      "agreement_heldout_after": 0.9340659340659341,
+      "agreement_heldout_before": 0.3076923076923077,
+      "fold": 3,
+      "fold_label": "C1",
+      "identity": false,
+      "matched_distance": 0.3614648481481986,
+      "n_test": 91,
+      "paper_label": "C2"
+    },
+    {
+      "agreement_heldout_after": 0.9340659340659341,
+      "agreement_heldout_before": 0.3076923076923077,
+      "fold": 3,
+      "fold_label": "C2",
+      "identity": false,
+      "matched_distance": 0.15306437453202368,
+      "n_test": 91,
+      "paper_label": "C1"
+    },
+    {
+      "agreement_heldout_after": 0.9340659340659341,
+      "agreement_heldout_before": 0.3076923076923077,
+      "fold": 3,
+      "fold_label": "C3",
+      "identity": true,
+      "matched_distance": 0.4098338223636408,
+      "n_test": 91,
+      "paper_label": "C3"
+    },
+    {
+      "agreement_heldout_after": 0.945054945054945,
+      "agreement_heldout_before": 0.945054945054945,
+      "fold": 4,
+      "fold_label": "C1",
+      "identity": true,
+      "matched_distance": 0.10213365731201123,
+      "n_test": 91,
+      "paper_label": "C1"
+    },
+    {
+      "agreement_heldout_after": 0.945054945054945,
+      "agreement_heldout_before": 0.945054945054945,
+      "fold": 4,
+      "fold_label": "C2",
+      "identity": true,
+      "matched_distance": 0.2356296450159598,
+      "n_test": 91,
+      "paper_label": "C2"
+    },
+    {
+      "agreement_heldout_after": 0.945054945054945,
+      "agreement_heldout_before": 0.945054945054945,
+      "fold": 4,
+      "fold_label": "C3",
+      "identity": true,
+      "matched_distance": 0.31264081066661903,
+      "n_test": 91,
+      "paper_label": "C3"
+    },
+    {
+      "agreement_heldout_after": 0.8571428571428571,
+      "agreement_heldout_before": 0.8571428571428571,
+      "fold": 5,
+      "fold_label": "C1",
+      "identity": true,
+      "matched_distance": 0.48888104521935655,
+      "n_test": 91,
+      "paper_label": "C1"
+    },
+    {
+      "agreement_heldout_after": 0.8571428571428571,
+      "agreement_heldout_before": 0.8571428571428571,
+      "fold": 5,
+      "fold_label": "C2",
+      "identity": true,
+      "matched_distance": 0.6011192870758315,
+      "n_test": 91,
+      "paper_label": "C2"
+    },
+    {
+      "agreement_heldout_after": 0.8571428571428571,
+      "agreement_heldout_before": 0.8571428571428571,
+      "fold": 5,
+      "fold_label": "C3",
+      "identity": true,
+      "matched_distance": 0.46272603103250204,
+      "n_test": 91,
+      "paper_label": "C3"
+    }
+  ],
+  "balanced_accuracy_contrasts": [
+    {
+      "aligned pooled": [
+        0.044510491112332684,
+        -0.0021550248848045597,
+        0.09173903917518253
+      ],
+      "contrast": "F2 minus F1",
+      "per-fold mean": [
+        0.0433343459385207,
+        -0.00447643448623668,
+        0.09385063171070772
+      ],
+      "pre-registered": [
+        0.0386249255464292,
+        -0.0087116110969308,
+        0.0864509573814651
+      ]
+    },
+    {
+      "aligned pooled": [
+        0.05746028870341674,
+        0.01599289513968818,
+        0.10199854802312745
+      ],
+      "contrast": "F3 minus F1",
+      "per-fold mean": [
+        0.054796155603254404,
+        0.013608522727499728,
+        0.09771293469719244
+      ],
+      "pre-registered": [
+        0.0551111220150665,
+        0.0139355567050703,
+        0.0990834956395269
+      ]
+    },
+    {
+      "aligned pooled": [
+        0.0849005447548602,
+        0.0323926477655674,
+        0.13652014081994027
+      ],
+      "contrast": "F2 minus F0",
+      "per-fold mean": [
+        0.08169596401250606,
+        0.02949656164038397,
+        0.13194936240622074
+      ],
+      "pre-registered": [
+        0.0550586467295629,
+        0.0024442194524963,
+        0.1079972455703709
+      ]
+    },
+    {
+      "aligned pooled": [
+        0.012174104986089507,
+        -0.03637567256587255,
+        0.05977578178771092
+      ],
+      "contrast": "F2_hallbroll minus F1",
+      "per-fold mean": [
+        0.0102546627893505,
+        -0.03827036897596092,
+        0.05814890886831741
+      ],
+      "pre-registered": [
+        0.0178378001581462,
+        -0.0289521798858155,
+        0.0637099734445559
+      ]
+    },
+    {
+      "aligned pooled": [
+        0.018556441268095913,
+        -0.026380641621107696,
+        0.06248333435003006
+      ],
+      "contrast": "F3_hallbroll minus F1",
+      "per-fold mean": [
+        0.016802077647741387,
+        -0.02770308146116246,
+        0.05875456241851279
+      ],
+      "pre-registered": [
+        0.0198338081421782,
+        -0.021147866548862,
+        0.0606164686993839
+      ]
+    },
+    {
+      "aligned pooled": [
+        0.05256415862861702,
+        -0.00037118828849215226,
+        0.10558589699236814
+      ],
+      "contrast": "F2_hallbroll minus F0",
+      "per-fold mean": [
+        0.04861628086333586,
+        -0.0035221698290188426,
+        0.10029206917457983
+      ],
+      "pre-registered": [
+        0.0342715213412799,
+        -0.018179425955155,
+        0.0891335549378187
+      ]
+    }
+  ],
+  "correctness_unchanged_by_alignment": true,
+  "runtime_s": 109.4
+}
