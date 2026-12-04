@@ -13,3 +13,5 @@ Run from the cgm-autoencoder folder with the `ssmcgm` conda env (torch, pandas, 
 Outputs go to the gitignored `outputs/autoencoder/`: `glucobench_days.npz`, `day_index.csv`, `norm_stats.json`, `prep_summary.json`, `ae_seed2026.pt` (weights with config and norm stats embedded), `train_log.csv`, `train_summary.json` and `figures/`. The sensitivity encoder writes the same files with the suffix `_hallbroll`.
 
 Colas timestamps in GlucoBench are rebased: every Colas participant starts at 2012-01-01 00:00:00, so Colas "days" begin at recording start, not at clock midnight. Colas stays in the primary encoder as pre-registered; figures therefore use "Hours from window start (h)". The `hallbroll` sensitivity encoder (same architecture, training settings, seed and split, normalization from its own train subset) shows the result without Colas. The primary encoder is the main result.
+
+Shared results (tracked, GlucoBench only, no AI-READI data): `results/checkpoints/` (both trained encoders, loadable with `torch.load(..., weights_only=False)` and `ConvAutoencoder`), `results/figures/` (loss curves) and `results/train_summary*.json`. AI-READI outputs are never tracked.
