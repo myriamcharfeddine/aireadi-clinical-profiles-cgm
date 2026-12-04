@@ -16,6 +16,20 @@ CHECKPOINT_PATH = OUTPUT_DIR / "ae_seed2026.pt"
 LOSS_CURVE_PNG = FIGURE_DIR / "loss_curve.png"
 RECONSTRUCTIONS_PNG = FIGURE_DIR / "reconstructions.png"
 
+# Encoder variants. "primary" is the pre-registered encoder (all sources, Part A normalization).
+# "hallbroll" is a sensitivity encoder without Colas (rebased Colas timestamps), same split,
+# normalization recomputed from its own train subset. Output names get the suffix.
+PRIMARY_VARIANT = "primary"
+VARIANTS = {
+    "primary": {"sources": ("colas", "hall", "broll"), "suffix": "", "label": "all sources"},
+    "hallbroll": {"sources": ("hall", "broll"), "suffix": "_hallbroll", "label": "Hall and Broll only"},
+}
+
+
+def variant_path(path: Path, variant: str) -> Path:
+    """Insert the variant suffix before the file extension."""
+    return path.with_name(path.stem + VARIANTS[variant]["suffix"] + path.suffix)
+
 # Sources: source label -> CSV file name. Non-T1D only; iglu.csv is the Broll dataset.
 SOURCES = {"colas": "colas.csv", "hall": "hall.csv", "broll": "iglu.csv"}
 EXCLUDED_T1D_FILES = ("weinstock.csv", "dubosson.csv")
@@ -60,12 +74,25 @@ BATCH_SIZE = 128
 MAX_EPOCHS = 200
 PATIENCE = 20
 DIVERGENCE_FACTOR = 10.0  # halt if train loss exceeds this multiple of the first epoch train loss
+CUBLAS_WORKSPACE_CONFIG = ":4096:8"  # required by torch deterministic mode on CUDA
 
 # Figures
 FIG_DPI = 200
 FIG_FONT_FAMILY = "sans-serif"
+FIG_TITLE_WEIGHT = "bold"
+FIG_FRAME_LINEWIDTH = 1.0
+LOSS_FIGSIZE = (7, 4.5)
+RECON_FIGSIZE = (13, 7)
+RECON_GRID = (2, 3)
 N_RECON_EXAMPLES = 6
 RECON_MARKER_SIZE = 3
+LINE_WIDTH = 1.4
+BEST_EPOCH_LINESTYLE = "--"
+MINUTES_PER_HOUR = 60
+X_TICK_STEP_H = 4
+SOURCE_DISPLAY = {"colas": "Colas", "hall": "Hall", "broll": "Broll"}
+RECON_X_LABEL = "Hours from window start (h)"  # Colas timestamps are rebased, so not clock time
+RECON_Y_LABEL = "Glucose (mg/dL)"
 COLOR_OBSERVED = "#000000"
 COLOR_RECON = "#5BBABA"
 COLOR_TRAIN_LOSS = "#888888"
