@@ -180,3 +180,12 @@ no outcome comparison, no feature set evaluated), and before the GRADE analysis 
 - Primary contrasts F3 vs F1, F2 vs F1 and F2 vs F0, reported as the median and the 2.5th to 97.5th percentile across repeats.
 
 **Domain check:** GRADE reconstruction error by arm vs GlucoBench validation error; a ratio above 2 is flagged and nothing is retuned.
+
+| Date | Deviation | Reason |
+| --- | --- | --- |
+| 2026-12-05 | Handcrafted features computed on clock-aligned 15-minute bins (readings shifted by at most 14 min), the same bins as the encoder days | 80 sensor restarts began a new 15-minute phase; needed for the 15-minute rule |
+| 2026-12-05 | Domain check flagged the primary encoder (ratio 2.14 overall). Analysis proceeds unchanged, flag reported | Pre-registered rule: flag, do not retune |
+| 2026-12-05 | Sensitivity: primary comparison repeated in complete cases on all six profile inputs | C-peptide and lipids missing in about a quarter of participants |
+| 2026-12-05 | Continuous C-peptide target log-transformed (log C-peptide) | Specified in the step 3 analysis plan; this section listed C-peptide without a transform |
+
+Decided on 2026-12-05 after building the analysis dataset, before any profile derivation or model fit.
