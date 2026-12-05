@@ -109,3 +109,34 @@ CV_SEEDS = tuple(range(2026, 2046))
 N_FOLDS = 5
 PROFILE_K = 3
 AHLQVIST_K = 4
+
+# ---------- step 3: pre-registered comparison (outputs in STEP3_DIR) ----------
+STEP3_DIR = WORK_DIR / "step3"
+PAPER1_DIR = CGM_ROOT / "paper1-clinical-profiles"
+PAPER1_ANALYSES_DIR = PAPER1_DIR / "analyses"
+PAPER1_MODULE_07 = "07_cgm_embedding_comparison"       # imported read-only for fold_matrices, fit_ridge and grids
+AIREADI_REPEATED_CONTRASTS = PAPER1_DIR / "results" / "aggregate" / "embedding_comparison_repeated_cv_contrasts.csv"
+AIREADI_REPEATED_FEATURE_SETS = PAPER1_DIR / "results" / "aggregate" / "embedding_comparison_repeated_cv_feature_sets.csv"
+PAPER1_PROFILE_STRATUM = "t2d_oral_non_insulin"         # Paper 1 recipe settings used: iterative imputation, k = 3
+SIX_INPUTS = tuple(PROFILE_INPUTS)
+FIVE_INPUTS = tuple(c for c in PROFILE_INPUTS if c != "waist_to_hip_ratio_baseline")
+AHLQVIST_COLUMNS = tuple(AHLQVIST_INPUTS)
+ANALYSES = {   # name: population, inputs, k, complete cases only
+    "primary_c1c3": {"arms": PRIMARY_ARMS, "inputs": SIX_INPUTS, "k": PROFILE_K, "complete_cases": False},
+    "glargine_c1c3": {"arms": SECONDARY_ARMS, "inputs": SIX_INPUTS, "k": PROFILE_K, "complete_cases": False},
+    "sens_no_whr": {"arms": PRIMARY_ARMS, "inputs": FIVE_INPUTS, "k": PROFILE_K, "complete_cases": False},
+    "sens_complete_cases": {"arms": PRIMARY_ARMS, "inputs": SIX_INPUTS, "k": PROFILE_K, "complete_cases": True},
+    "secondary_ahlqvist": {"arms": PRIMARY_ARMS, "inputs": AHLQVIST_COLUMNS, "k": AHLQVIST_K, "complete_cases": False},
+}
+CONTINUOUS_ANALYSIS = "secondary_continuous"           # primary arms, folds of primary_c1c3
+CONTINUOUS_TARGETS = {"target_bmi": "none", "target_log_tg": "none", "target_hdl": "none",
+                      "target_log_tg_hdl": "none", "target_cpeptide": "log", "target_hba1c": "none"}
+CONTINUOUS_LABELS = {"target_bmi": "BMI", "target_log_tg": "log TG", "target_hdl": "HDL", "target_log_tg_hdl": "log TG/HDL",
+                     "target_cpeptide": "log C-peptide", "target_hba1c": "HbA1c (sanity)"}
+CONTRASTS = (("F2", "F1"), ("F3", "F1"), ("F2", "F0"), ("F2_hallbroll", "F1"), ("F3_hallbroll", "F1"), ("F2_hallbroll", "F0"))
+BA_GAIN, R2_GAIN = 0.03, 0.02          # section 6 thresholds
+REPORT_GAIN = 0.03                     # share-of-repeats threshold requested for every analysis
+PERCENTILES = (2.5, 50.0, 97.5)
+FEATURE_PREFIX_F1 = "f1_"
+FEATURE_PREFIX_F2 = "f2_{variant}_"
+THREADS_PER_PROCESS = "2"
