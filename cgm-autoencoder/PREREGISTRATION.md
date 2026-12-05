@@ -135,3 +135,68 @@ Decided on 2026-12-04 AFTER seeing the comparison results. Sensitivity and explo
 ## 10. Out of scope for the first comparison
 
 GRADE, Framingham, feature documentation, shape-only embeddings, multiple seeds, per-stratum breakdown (only if time allows).
+
+## 11. GRADE external validation
+
+Committed 2026-12-04, after the AI-READI comparison and after a GRADE inventory and quality check (file
+structure, counts, CGM wear and capture distributions, recomputation of the provided CGM summary metrics;
+no outcome comparison, no feature set evaluated), and before the GRADE analysis dataset was built.
+
+**Populations**
+- Primary: glimepiride, liraglutide and sitagliptin arms pooled.
+- Secondary: glargine arm separately.
+- Per-arm results are descriptive.
+
+**CGM**
+- Clip to 40 to 400 mg/dL; 15 min bins (floor); midnight-to-midnight days on local time.
+- A valid day has at least 68 of 96 slots observed; participants need at least 5 valid days.
+- Encoders frozen, never retrained or tuned on GRADE.
+
+**Handcrafted features**
+- Paper 1 set computed at 15 min sampling.
+- MAGE moving-average windows rescaled to 2 and 11 readings; coverage floor rescaled to 333 readings.
+- No time zone conversion (GRADE times are local).
+
+**Labs**
+- Nearest CGM: the _cgmvisit columns; triglycerides and HDL from grade_repeated within 60 days of CGM start.
+- Waist-to-hip ratio: nearest annual (G44) measurement from the GRADE_V1 raw annual.csv.
+
+**Primary target**
+- C1–C3 by the Paper 1 recipe (6 variables, k = 3, iterative imputation), refit within each training fold,
+  cluster numbering aligned by Hungarian matching to a full-sample reference fit.
+- Sensitivity: profiles without waist-to-hip ratio.
+
+**Secondary targets**
+- Ahlqvist-like clusters (k = 4; age at diagnosis, BMI, HbA1c, HOMA1-B and HOMA1-IR C-peptide versions, all at
+  baseline; no GAD), refit and aligned the same way.
+- Continuous: BMI, log triglycerides, HDL, log TG/HDL, C-peptide, HbA1c (sanity).
+
+**Feature sets:** F0 to F3 and both encoders, as in AI-READI.
+
+**Evaluation**
+- 5-fold participant-level CV repeated 20 times (seeds 2026 to 2045) from the start, stratified by arm and profile.
+- Primary metric: per-fold-mean balanced accuracy.
+- Same models, grids, bootstrap and +0.03 rule as in AI-READI.
+- Primary contrasts F3 vs F1, F2 vs F1 and F2 vs F0, reported as the median and the 2.5th to 97.5th percentile across repeats.
+
+**Domain check:** GRADE reconstruction error by arm vs GlucoBench validation error; a ratio above 2 is flagged and nothing is retuned.
+
+| Date | Deviation | Reason |
+| --- | --- | --- |
+| 2026-12-05 | Handcrafted features computed on clock-aligned 15-minute bins (readings shifted by at most 14 min), the same bins as the encoder days | 80 sensor restarts began a new 15-minute phase; needed for the 15-minute rule |
+| 2026-12-05 | Domain check flagged the primary encoder (ratio 2.14 overall). Analysis proceeds unchanged, flag reported | Pre-registered rule: flag, do not retune |
+| 2026-12-05 | Sensitivity: primary comparison repeated in complete cases on all six profile inputs | C-peptide and lipids missing in about a quarter of participants |
+| 2026-12-05 | Continuous C-peptide target log-transformed (log C-peptide) | Specified in the step 3 analysis plan; this section listed C-peptide without a transform |
+
+Decided on 2026-12-05 after building the analysis dataset, before any profile derivation or model fit.
+
+| Date | Deviation | Reason |
+| --- | --- | --- |
+| 2026-12-05 | Replication of Paper 1 core claims in GRADE, same methods as Paper 1, primary arms pooled, glargine exploratory. Replicated = same direction with the GRADE 95% CI excluding the null; magnitudes reported side by side | External validation requested in Paper 1 limitations |
+| 2026-12-05 | Implementation: participants with at least 5 valid days (step 2); profiles fit on a training subset of 71% (Paper 1's 1,131 of 1,591), drawn within each arm with seed 2026, everyone assigned to the frozen centroids; CGM groups fit on the same training subset; Paper 1 seeds, resample and permutation counts otherwise; prediction CIs by bootstrap only (no permutation nulls); Table 1 rebuilt for GRADE variables with counts of 1 to 4 masked | GRADE has no Paper 1 split file; prediction permutation nulls are not needed for the replication criterion |
+
+Decided on 2026-12-05 after the step 3 autoencoder comparison, before running any of the analyses below.
+
+| Date | Deviation | Reason |
+| --- | --- | --- |
+| 2026-12-05 | For presentation, GRADE profiles matched to AI-READI phenotypes by Hungarian matching on within-cohort standardized centroids of the six inputs; labels renamed only, no refit, no change to any statistic | Profile numbering follows HbA1c order and differs between cohorts |
