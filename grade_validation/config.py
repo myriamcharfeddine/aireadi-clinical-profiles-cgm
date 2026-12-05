@@ -3,10 +3,14 @@
 Code only lives in this repository. GRADE data and every output stay in WORK_DIR, outside any repository.
 Pure Python so both environments (paper1-cgm for features, ssmcgm for the encoders) can import it.
 """
+import os
 from pathlib import Path
 
 # ---------- locations ----------
-CGM_ROOT = Path("/home/myriamcharfeddine/CGM")
+CGM_ROOT_ENV = "CGM_ROOT"   # folder holding Data/, cgm-autoencoder/ and paper1-clinical-profiles/
+if not os.environ.get(CGM_ROOT_ENV):
+    raise RuntimeError(f"Set {CGM_ROOT_ENV} to the folder that holds Data/, cgm-autoencoder/ and paper1-clinical-profiles/")
+CGM_ROOT = Path(os.environ[CGM_ROOT_ENV]).expanduser()
 DATA_ROOT = CGM_ROOT / "Data"
 GRADE_DIR = DATA_ROOT / "grade" / "data"                 # ready-to-use GRADE files (read-only)
 GRADE_RAW_DIR = DATA_ROOT / "GRADE_V1"                   # raw release (read-only; annual.csv only)
