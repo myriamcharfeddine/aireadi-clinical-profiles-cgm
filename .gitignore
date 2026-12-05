@@ -1,0 +1,14 @@
+# Code only. GRADE data and every output live in Data/grade_work/, outside this repo.
+*.csv
+*.parquet
+*.npz
+*.npy
+*.pt
+*.json
+*.png
+*.pdf
+*.sas7bdat
+*.rds
+outputs/
+data/
+__pycache__/
