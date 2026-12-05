@@ -196,3 +196,7 @@ Decided on 2026-12-05 after building the analysis dataset, before any profile de
 | 2026-12-05 | Implementation: participants with at least 5 valid days (step 2); profiles fit on a training subset of 71% (Paper 1's 1,131 of 1,591), drawn within each arm with seed 2026, everyone assigned to the frozen centroids; CGM groups fit on the same training subset; Paper 1 seeds, resample and permutation counts otherwise; prediction CIs by bootstrap only (no permutation nulls); Table 1 rebuilt for GRADE variables with counts of 1 to 4 masked | GRADE has no Paper 1 split file; prediction permutation nulls are not needed for the replication criterion |
 
 Decided on 2026-12-05 after the step 3 autoencoder comparison, before running any of the analyses below.
+
+| Date | Deviation | Reason |
+| --- | --- | --- |
+| 2026-12-05 | For presentation, GRADE profiles matched to AI-READI phenotypes by Hungarian matching on within-cohort standardized centroids of the six inputs; labels renamed only, no refit, no change to any statistic | Profile numbering follows HbA1c order and differs between cohorts |
