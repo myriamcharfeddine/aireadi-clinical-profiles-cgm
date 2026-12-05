@@ -1,6 +1,6 @@
 # Paper map
 
-Each manuscript item, the script that produces it and the tracked output that holds it. Item names follow the 19 October 2026 draft (`docs/paper1_draft_2026-10-19.pdf`). Every quoted number is checked against these outputs by `tests/test_paper_numbers.py`. Numbers are stored unrounded in `results/numbers/<script>.json`.
+Each manuscript item, the script that produces it and the tracked output that holds it. The first sections use the item names of the 19 October 2026 draft (`docs/paper1_draft_2026-10-19.pdf`); the December 2026 draft additions (learned CGM representation, GRADE validation, review analyses) are listed in their own section below, with the December item names where they are fixed. Every quoted number is checked against these outputs by `tests/test_paper_numbers.py`. Numbers are stored unrounded in `results/numbers/<script>.json`.
 
 ## Tables and figures
 
@@ -75,3 +75,22 @@ The JSON key comes first, then where it comes from in `results/aggregate/`.
 
 - **ARI 0.42 between windows (held-out):** `heldout_ari`. It is rounded to 2 decimals because the held-out n is masked. Source: `temporal_agreement.csv`.
 - **ARI with the profiles 0.030 and 0.036:** `profile_ari_window_a`, `profile_ari_window_b`. Source: `temporal_profile_agreement.csv`.
+
+## December 2026 draft additions
+
+Analyses 07 to 07e use the frozen GlucoBench encoder from `cgm-autoencoder/` (torch lives only there; see the README). Their design and every deviation, including the review analyses decided on 2026-12-05, are logged in `cgm-autoencoder/PREREGISTRATION.md`.
+
+| Item | Script | Output |
+|---|---|---|
+| Figure 1 (study workflow; every n read from outputs) | `analyses/09_review_tables_and_workflow.py` | `results/paper_additions/figure_1_workflow.{pdf,png}` |
+| Methods 2.1 eligibility (table and two sentences) | `analyses/08_cohort_eligibility.py` | `results/paper_additions/cohort_eligibility.{csv,tex}`, `cohort_eligibility_methods.tex`; `results/numbers/08_cohort_eligibility.json` |
+| Table S2 (CGM metrics: thresholds, denominators, F1a or F1) | `09` | `results/paper_additions/table_s2_cgm_metrics.{csv,tex}` |
+| Embedding comparison, non-insulin T2D (pre-registered) | `analyses/07_cgm_embedding_comparison.py`, `07b` (sensitivity) | `results/aggregate/embedding_comparison_*.csv`; `results/numbers/07_*.json`, `07b_*.json` |
+| Repeated cross-validation (20 x 5 folds) and its figure | `07c`, `07d` | `results/aggregate/embedding_comparison_repeated_cv_*.csv`; `results/paper_additions/figure_4_embedding_repeated_cv.{pdf,png}` |
+| Embedding comparison within each stratum, F1a and F3a, F1 + TBR < 54 (review Parts B and C) | `analyses/07e_embedding_comparison_by_stratum.py` | `results/paper_additions/table_embedding_by_stratum{,_continuous}.{csv,tex}`; `results/aggregate/embedding_by_stratum_*.csv`; `results/numbers/07e_embedding_comparison_by_stratum.json` |
+| Table S6 (target-specific analyzable and missing n, both cohorts) | `09` (from `07e` and the GRADE review summary) | `results/paper_additions/table_s6_target_n.{csv,tex}` |
+| Figure 4 (embedding gains in AI-READI and GRADE), Figure 5 (Paper 1 findings in both cohorts), Tables S3 and S5 | `grade-validation/code/scripts/06_paper_outputs.py` | `grade-validation/results/paper/` |
+| Table S4 (Paper 1 findings: AI-READI, GRADE, GRADE glargine, 95% CIs) | `grade-validation/code/scripts/07_review_additions.py --summarize` | `grade-validation/results/paper/table_s4_replication.{csv,tex}` |
+| GRADE: F1a and F3a, arm-level results, complete-case replication (review Part D) | `grade-validation/code/scripts/07_review_additions.py` | `grade-validation/results/summaries/review/` |
+
+GRADE entry points (`grade-validation/code/README.md`): scripts 01 to 03 build the analysis dataset, 04 is the pre-registered comparison, 05 the replication of Paper 1's findings, 06 the paper figures and tables, 07 the review additions. GRADE data stay outside every repository; only aggregate outputs are copied here.
