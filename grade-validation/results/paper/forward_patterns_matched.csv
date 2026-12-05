@@ -1,0 +1,19 @@
+window,metric,pair,aireadi,grade_matched,same,pattern
+window_48h,coefficient_of_variation_pct,C1 vs C2,C1 > C2,C1 > C2,True,partly
+window_48h,coefficient_of_variation_pct,C1 vs C3,C1 ~ C3,C1 > C3,False,partly
+window_48h,coefficient_of_variation_pct,C2 vs C3,C2 < C3,C2 ~ C3,False,partly
+window_48h,mean_glucose,C1 vs C2,C1 ~ C2,C1 < C2,False,does not hold
+window_48h,mean_glucose,C1 vs C3,C1 < C3,C1 ~ C3,False,does not hold
+window_48h,mean_glucose,C2 vs C3,C2 < C3,C2 > C3,False,does not hold
+window_48h,time_in_range_pct,C1 vs C2,C1 ~ C2,C1 > C2,False,does not hold
+window_48h,time_in_range_pct,C1 vs C3,C1 > C3,C1 < C3,False,does not hold
+window_48h,time_in_range_pct,C2 vs C3,C2 > C3,C2 < C3,False,does not hold
+window_full,coefficient_of_variation_pct,C1 vs C2,C1 > C2,C1 > C2,True,partly
+window_full,coefficient_of_variation_pct,C1 vs C3,C1 < C3,C1 > C3,False,partly
+window_full,coefficient_of_variation_pct,C2 vs C3,C2 < C3,C2 ~ C3,False,partly
+window_full,mean_glucose,C1 vs C2,C1 ~ C2,C1 < C2,False,does not hold
+window_full,mean_glucose,C1 vs C3,C1 < C3,C1 ~ C3,False,does not hold
+window_full,mean_glucose,C2 vs C3,C2 < C3,C2 > C3,False,does not hold
+window_full,time_in_range_pct,C1 vs C2,C1 ~ C2,C1 > C2,False,does not hold
+window_full,time_in_range_pct,C1 vs C3,C1 > C3,C1 < C3,False,does not hold
+window_full,time_in_range_pct,C2 vs C3,C2 > C3,C2 < C3,False,does not hold

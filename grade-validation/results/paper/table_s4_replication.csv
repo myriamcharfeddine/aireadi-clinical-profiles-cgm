@@ -1,0 +1,34 @@
+Claim,AI-READI,GRADE primary arms [95% CI],Replicated,GRADE glargine [95% CI],Replicated (glargine)
+"Forward eta squared: mean glucose, first 48 h","0.068 [0.029, 0.120]","0.095 [0.065, 0.131]",yes,"0.137 [0.069, 0.215]",yes
+"Forward eta squared: time in range, first 48 h","0.064 [0.025, 0.116]","0.046 [0.025, 0.074]",yes,"0.058 [0.013, 0.126]",yes
+"Forward eta squared: CV, first 48 h","0.042 [0.015, 0.087]","0.023 [0.009, 0.046]",yes,"0.049 [0.014, 0.113]",yes
+"Forward eta squared: mean glucose, full record","0.057 [0.021, 0.109]","0.109 [0.078, 0.147]",yes,"0.163 [0.092, 0.253]",yes
+"Forward eta squared: time in range, full record","0.078 [0.038, 0.133]","0.065 [0.041, 0.097]",yes,"0.077 [0.025, 0.153]",yes
+"Forward eta squared: CV, full record","0.052 [0.023, 0.100]","0.020 [0.008, 0.041]",yes,"0.033 [0.004, 0.086]",yes
+Reverse: ARI CGM groups vs profiles,"0.039 [0.020, 0.068]","0.041 [0.029, 0.057]",yes,"0.039 [0.020, 0.073]",yes
+Reverse: NMI CGM groups vs profiles,"0.045 [0.025, 0.077]","0.048 [0.033, 0.068]",yes,"0.054 [0.028, 0.098]",yes
+Reverse: Cramer's V (bias-corrected) CGM groups vs profiles,"0.205 [0.148, 0.272]","0.229 [0.188, 0.274]",yes,"0.239 [0.160, 0.326]",yes
+Reverse eta squared: age,"0.061 [0.024, 0.113]","0.021 [0.008, 0.041]",yes,"0.033 [0.007, 0.085]",yes
+Reverse eta squared: BMI,"0.020 [0.001, 0.060]","0.000 [0.000, 0.009]",no,"0.002 [0.000, 0.036]",partly
+Reverse eta squared: HbA1c,"0.422 [0.343, 0.497]","0.349 [0.302, 0.395]",yes,"0.315 [0.232, 0.399]",yes
+Reverse eta squared: C-peptide,"0.002 [0.000, 0.029]","0.000 [0.000, 0.009]",yes (null replicated),"0.026 [0.000, 0.090]",yes (null replicated)
+Reverse eta squared: TG/HDL,"0.025 [0.004, 0.069]","0.029 [0.011, 0.057]",yes,"0.056 [0.015, 0.130]",yes
+Reverse eta squared: waist-to-hip,"0.028 [0.004, 0.069]","0.009 [0.001, 0.024]",yes,"0.000 [0.000, 0.023]",no
+R² from CGM: HbA1c,"0.590 [0.455, 0.682]","0.668 [0.607, 0.717]",yes,"0.701 [0.588, 0.770]",yes
+R² from CGM: C-peptide,"-0.000 [-0.024, 0.016]","0.044 [0.013, 0.070]",no (effect in GRADE),"0.029 [-0.022, 0.071]",yes (null replicated)
+R² from CGM: TG/HDL,"0.002 [-0.033, 0.037]","0.055 [0.010, 0.091]",no (effect in GRADE),"0.043 [-0.038, 0.119]",yes (null replicated)
+R² from CGM: age,"0.104 [0.048, 0.153]","0.049 [0.020, 0.076]",yes,"0.068 [0.015, 0.114]",yes
+R² from CGM: BMI,"0.062 [0.016, 0.100]","0.097 [0.061, 0.128]",yes,"0.053 [-0.011, 0.105]",partly
+R² from CGM: waist-to-hip,"0.050 [0.009, 0.087]","0.016 [-0.000, 0.030]",partly,"0.001 [-0.032, 0.024]",partly
+"Prediction: profiles from CGM alone, macro AUROC","0.649 [0.612, 0.686]","0.686 [0.661, 0.709]",yes,"0.665 [0.621, 0.708]",yes
+"Prediction: profiles from CGM alone, balanced accuracy","0.448 [0.400, 0.496]","0.497 [0.469, 0.528]",yes,"0.480 [0.427, 0.533]",yes
+"Prediction: profiles from HbA1c alone, macro AUROC","0.605 [0.570, 0.643]","0.651 [0.631, 0.670]",yes,"0.661 [0.618, 0.703]",yes
+"Prediction: profiles from HbA1c alone, balanced accuracy","0.435 [0.397, 0.478]","0.466 [0.441, 0.492]",yes,"0.504 [0.453, 0.553]",yes
+"Prediction: gain of HbA1c + CGM over HbA1c, macro AUROC","0.055 [0.017, 0.094]","0.051 [0.031, 0.069]",yes,"0.011 [-0.024, 0.045]",partly
+"Prediction: gain of HbA1c + CGM over HbA1c, balanced accuracy","0.037 [-0.021, 0.091]","0.053 [0.022, 0.084]",no (effect in GRADE),"-0.030 [-0.084, 0.024]",yes (null replicated)
+Temporal: held-out ARI between 3-day windows,"0.420 [0.300, 0.580]","0.390 [0.305, 0.489]",yes,"0.238 [0.106, 0.415]",yes
+"Temporal: ARI with profiles, window A","0.030 [0.013, 0.057]","0.038 [0.026, 0.055]",yes,"0.039 [0.017, 0.078]",yes
+"Temporal: ARI with profiles, window B","0.036 [0.017, 0.064]","0.047 [0.033, 0.066]",yes,"0.039 [0.017, 0.076]",yes
+"Pairwise pattern, matched phenotypes: Mean glucose (full record)",C1 ~ C2; C1 < C3; C2 < C3,C1 < C2; C1 ~ C3; C2 > C3,does not hold,not assessed,
+"Pairwise pattern, matched phenotypes: Time in range (full record)",C1 ~ C2; C1 > C3; C2 > C3,C1 > C2; C1 < C3; C2 < C3,does not hold,not assessed,
+"Pairwise pattern, matched phenotypes: CV (full record)",C1 > C2; C1 < C3; C2 < C3,C1 > C2; C1 > C3; C2 ~ C3,partly,not assessed,

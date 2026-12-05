@@ -1,0 +1,6 @@
+,Glimepiride,Liraglutide,Sitagliptin,Glargine,primary_pooled,all
+randomized,1218,1227,1231,1229,3676,4905
+has_cgm,396,443,414,369,1253,1622
+with_any_valid_day,388,441,408,367,1237,1604
+with_5_or_more_valid_days,358,422,390,340,1170,1510
+passes_feature_coverage_floor,358,422,390,340,1170,1510
