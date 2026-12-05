@@ -140,3 +140,19 @@ PERCENTILES = (2.5, 50.0, 97.5)
 FEATURE_PREFIX_F1 = "f1_"
 FEATURE_PREFIX_F2 = "f2_{variant}_"
 THREADS_PER_PROCESS = "2"
+
+# ---------- step 3b: replication of Paper 1 core claims (outputs in STEP3B_DIR) ----------
+STEP3B_DIR = WORK_DIR / "step3b"
+POPULATIONS_3B = {"primary": {"arms": PRIMARY_ARMS, "paper1_stratum": "t2d_oral_non_insulin"},
+                  "glargine": {"arms": SECONDARY_ARMS, "paper1_stratum": "insulin_dependent"}}   # both: k = 3, iterative imputation
+PAPER1_TRAIN_N, PAPER1_COHORT_N = 1131, 1591                                     # Paper 1 split file
+TRAIN_FRACTION = PAPER1_TRAIN_N / PAPER1_COHORT_N
+TRAIN_SEED = 2026
+SEX_COLUMN = "sex"
+FEMALE_VALUE = "Female"
+TEMPORAL_DESIGN = "days3"
+PREDICTION_JOBS = 3
+SMALL_MAX = 4
+MASK_SMALL, MASK_COMPLEMENT = "<5", "NR"
+AIREADI_AGG = PAPER1_DIR / "results" / "aggregate"
+AIREADI_NUMBERS = PAPER1_DIR / "results" / "numbers"
