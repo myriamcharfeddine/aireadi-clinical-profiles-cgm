@@ -1,0 +1,966 @@
+{
+  "alignment": {
+    "healthy": {
+      "folds": 100,
+      "folds_renumbered": 0,
+      "median_agreement_heldout_vs_paper": 0.981651376146789,
+      "min_agreement_heldout_vs_paper": 0.9333333333333333
+    },
+    "insulin_dependent": {
+      "folds": 100,
+      "folds_renumbered": 31,
+      "median_agreement_heldout_vs_paper": 0.859375,
+      "min_agreement_heldout_vs_paper": 0.5
+    },
+    "pre_diabetes": {
+      "folds": 100,
+      "folds_renumbered": 0,
+      "median_agreement_heldout_vs_paper": 0.975,
+      "min_agreement_heldout_vs_paper": 0.8765432098765432
+    },
+    "t2d_oral_non_insulin": {
+      "folds": 100,
+      "folds_renumbered": 37,
+      "median_agreement_heldout_vs_paper": 0.945054945054945,
+      "min_agreement_heldout_vs_paper": 0.8351648351648352
+    }
+  },
+  "continuous_contrasts": {
+    "healthy | BMI | F2 minus F0": {
+      "median": 0.03593294820671683,
+      "p2_5": 0.010305306012604038,
+      "p97_5": 0.0505110657688917,
+      "share_above_0": 1.0
+    },
+    "healthy | BMI | F2 minus F1": {
+      "median": -0.05236411054010631,
+      "p2_5": -0.08286145462917076,
+      "p97_5": -0.028708848624478714,
+      "share_above_0": 0.0
+    },
+    "healthy | BMI | F3 minus F1": {
+      "median": -0.041407703116696615,
+      "p2_5": -0.06372126845396897,
+      "p97_5": -0.017835357160886217,
+      "share_above_0": 0.0
+    },
+    "healthy | BMI | F3a minus F1a": {
+      "median": -0.031010177272672412,
+      "p2_5": -0.05165170665466974,
+      "p97_5": -0.00773859831129744,
+      "share_above_0": 0.05
+    },
+    "healthy | HDL | F2 minus F0": {
+      "median": 0.05036279369133145,
+      "p2_5": 0.018048739172819295,
+      "p97_5": 0.06487378427654619,
+      "share_above_0": 1.0
+    },
+    "healthy | HDL | F2 minus F1": {
+      "median": -0.011707366642564498,
+      "p2_5": -0.04058507005933867,
+      "p97_5": 0.01269648973379946,
+      "share_above_0": 0.2
+    },
+    "healthy | HDL | F3 minus F1": {
+      "median": -0.007791522010886398,
+      "p2_5": -0.04010129882128254,
+      "p97_5": 0.008734786363831818,
+      "share_above_0": 0.25
+    },
+    "healthy | HDL | F3a minus F1a": {
+      "median": 0.0430078161209928,
+      "p2_5": 0.012062769808014248,
+      "p97_5": 0.061267274528642404,
+      "share_above_0": 1.0
+    },
+    "healthy | HbA1c (sanity) | F2 minus F0": {
+      "median": -0.03113256163782796,
+      "p2_5": -0.05632333319885225,
+      "p97_5": -0.0119840943194565,
+      "share_above_0": 0.0
+    },
+    "healthy | HbA1c (sanity) | F2 minus F1": {
+      "median": -0.028235771190148584,
+      "p2_5": -0.057182297775349,
+      "p97_5": -0.0016660813252480605,
+      "share_above_0": 0.05
+    },
+    "healthy | HbA1c (sanity) | F3 minus F1": {
+      "median": -0.03441243742918515,
+      "p2_5": -0.06279152387904122,
+      "p97_5": -0.010226500685646352,
+      "share_above_0": 0.0
+    },
+    "healthy | HbA1c (sanity) | F3a minus F1a": {
+      "median": -0.04342191782702237,
+      "p2_5": -0.06378793779119493,
+      "p97_5": -0.022631928954057644,
+      "share_above_0": 0.0
+    },
+    "healthy | log C-peptide | F2 minus F0": {
+      "median": -0.043794403032136386,
+      "p2_5": -0.08753019380052436,
+      "p97_5": -0.015372912750970039,
+      "share_above_0": 0.0
+    },
+    "healthy | log C-peptide | F2 minus F1": {
+      "median": -0.09027059493538508,
+      "p2_5": -0.11466958827846828,
+      "p97_5": -0.051437164141684845,
+      "share_above_0": 0.0
+    },
+    "healthy | log C-peptide | F3 minus F1": {
+      "median": -0.06596203342465773,
+      "p2_5": -0.09588289065731952,
+      "p97_5": -0.03643962752690907,
+      "share_above_0": 0.0
+    },
+    "healthy | log C-peptide | F3a minus F1a": {
+      "median": -0.063877729910503,
+      "p2_5": -0.09323202768124604,
+      "p97_5": -0.03571833526695359,
+      "share_above_0": 0.0
+    },
+    "healthy | log TG | F2 minus F0": {
+      "median": -0.050708089984687066,
+      "p2_5": -0.0722682573564388,
+      "p97_5": -0.02793241002965132,
+      "share_above_0": 0.0
+    },
+    "healthy | log TG | F2 minus F1": {
+      "median": -0.042576813206656294,
+      "p2_5": -0.07013904984489192,
+      "p97_5": -0.0007655603274981174,
+      "share_above_0": 0.05
+    },
+    "healthy | log TG | F3 minus F1": {
+      "median": -0.03650073182233926,
+      "p2_5": -0.06620727423103437,
+      "p97_5": -0.002633793025583522,
+      "share_above_0": 0.05
+    },
+    "healthy | log TG | F3a minus F1a": {
+      "median": -0.0364165047736999,
+      "p2_5": -0.060466484917465875,
+      "p97_5": 0.0034822176413953337,
+      "share_above_0": 0.05
+    },
+    "healthy | log TG/HDL | F2 minus F0": {
+      "median": -0.01850191519042549,
+      "p2_5": -0.036107687381019424,
+      "p97_5": 0.006870985684467134,
+      "share_above_0": 0.1
+    },
+    "healthy | log TG/HDL | F2 minus F1": {
+      "median": -0.026325499715555478,
+      "p2_5": -0.05499883501485379,
+      "p97_5": 0.00810783055356001,
+      "share_above_0": 0.05
+    },
+    "healthy | log TG/HDL | F3 minus F1": {
+      "median": -0.022843013225110564,
+      "p2_5": -0.051194869058503775,
+      "p97_5": 0.010235481728259688,
+      "share_above_0": 0.15
+    },
+    "healthy | log TG/HDL | F3a minus F1a": {
+      "median": -0.01074705024807171,
+      "p2_5": -0.043688712441778,
+      "p97_5": 0.02674029231713251,
+      "share_above_0": 0.3
+    },
+    "insulin_dependent | BMI | F2 minus F0": {
+      "median": -0.06402963471987866,
+      "p2_5": -0.133006027408979,
+      "p97_5": -0.022200854641465033,
+      "share_above_0": 0.0
+    },
+    "insulin_dependent | BMI | F2 minus F1": {
+      "median": -0.05908643333237429,
+      "p2_5": -0.1313690854682759,
+      "p97_5": -0.023212081120894013,
+      "share_above_0": 0.0
+    },
+    "insulin_dependent | BMI | F3 minus F1": {
+      "median": -0.08179575103824743,
+      "p2_5": -0.1321093224621696,
+      "p97_5": -0.04811993759610208,
+      "share_above_0": 0.0
+    },
+    "insulin_dependent | BMI | F3a minus F1a": {
+      "median": -0.08165616858635227,
+      "p2_5": -0.13882918005633427,
+      "p97_5": -0.0065894542695592116,
+      "share_above_0": 0.05
+    },
+    "insulin_dependent | HDL | F2 minus F0": {
+      "median": 0.050701590599428026,
+      "p2_5": -0.019588404245011744,
+      "p97_5": 0.08515791451615969,
+      "share_above_0": 0.9
+    },
+    "insulin_dependent | HDL | F2 minus F1": {
+      "median": 0.0799942026910902,
+      "p2_5": 0.004414117892289177,
+      "p97_5": 0.11428145187184152,
+      "share_above_0": 0.95
+    },
+    "insulin_dependent | HDL | F3 minus F1": {
+      "median": 0.053752554307083866,
+      "p2_5": -0.014434385790566717,
+      "p97_5": 0.09198227568208495,
+      "share_above_0": 0.95
+    },
+    "insulin_dependent | HDL | F3a minus F1a": {
+      "median": 0.06334517044048221,
+      "p2_5": -0.004902753340911753,
+      "p97_5": 0.11886294191213256,
+      "share_above_0": 0.95
+    },
+    "insulin_dependent | HbA1c (sanity) | F2 minus F0": {
+      "median": -0.011826873964624895,
+      "p2_5": -0.05484446696040178,
+      "p97_5": 0.017218116799577583,
+      "share_above_0": 0.15
+    },
+    "insulin_dependent | HbA1c (sanity) | F2 minus F1": {
+      "median": 0.014318158585461593,
+      "p2_5": -0.01584667171510374,
+      "p97_5": 0.057935575169940155,
+      "share_above_0": 0.7
+    },
+    "insulin_dependent | HbA1c (sanity) | F3 minus F1": {
+      "median": 0.007438113575460814,
+      "p2_5": -0.02362458942299124,
+      "p97_5": 0.051531280902763064,
+      "share_above_0": 0.65
+    },
+    "insulin_dependent | HbA1c (sanity) | F3a minus F1a": {
+      "median": 0.011245064251499182,
+      "p2_5": -0.034681830804097896,
+      "p97_5": 0.05915522595120129,
+      "share_above_0": 0.6
+    },
+    "insulin_dependent | log C-peptide | F2 minus F0": {
+      "median": 0.19592102788736004,
+      "p2_5": 0.12975780938381207,
+      "p97_5": 0.25168865355700537,
+      "share_above_0": 1.0
+    },
+    "insulin_dependent | log C-peptide | F2 minus F1": {
+      "median": 0.04126976238675889,
+      "p2_5": 0.0010043472712491508,
+      "p97_5": 0.10589306913338788,
+      "share_above_0": 0.95
+    },
+    "insulin_dependent | log C-peptide | F3 minus F1": {
+      "median": 0.043845631032129184,
+      "p2_5": 0.008413486909757042,
+      "p97_5": 0.09995937119652133,
+      "share_above_0": 1.0
+    },
+    "insulin_dependent | log C-peptide | F3a minus F1a": {
+      "median": 0.08046131544006774,
+      "p2_5": 0.029900482181129985,
+      "p97_5": 0.13869184646114063,
+      "share_above_0": 1.0
+    },
+    "insulin_dependent | log TG | F2 minus F0": {
+      "median": -0.03944555154434848,
+      "p2_5": -0.13639166147436968,
+      "p97_5": 0.01217031649588484,
+      "share_above_0": 0.15
+    },
+    "insulin_dependent | log TG | F2 minus F1": {
+      "median": 0.006763030747230836,
+      "p2_5": -0.09007743285162426,
+      "p97_5": 0.05893499222520394,
+      "share_above_0": 0.7
+    },
+    "insulin_dependent | log TG | F3 minus F1": {
+      "median": -0.009978158068265408,
+      "p2_5": -0.0498515776037778,
+      "p97_5": 0.037230351211632824,
+      "share_above_0": 0.4
+    },
+    "insulin_dependent | log TG | F3a minus F1a": {
+      "median": -7.551360383539762e-05,
+      "p2_5": -0.0683985950262016,
+      "p97_5": 0.06107951527703094,
+      "share_above_0": 0.5
+    },
+    "insulin_dependent | log TG/HDL | F2 minus F0": {
+      "median": -0.011662731484904654,
+      "p2_5": -0.09958174386445524,
+      "p97_5": 0.01599721196741065,
+      "share_above_0": 0.25
+    },
+    "insulin_dependent | log TG/HDL | F2 minus F1": {
+      "median": 0.02398016851507584,
+      "p2_5": -0.06525527553047752,
+      "p97_5": 0.0812605941429066,
+      "share_above_0": 0.9
+    },
+    "insulin_dependent | log TG/HDL | F3 minus F1": {
+      "median": 0.005481198615291061,
+      "p2_5": -0.030450905248352683,
+      "p97_5": 0.05486577949505494,
+      "share_above_0": 0.7
+    },
+    "insulin_dependent | log TG/HDL | F3a minus F1a": {
+      "median": 0.009237417064468845,
+      "p2_5": -0.07588225338766236,
+      "p97_5": 0.057512534114864275,
+      "share_above_0": 0.55
+    },
+    "pre_diabetes | BMI | F2 minus F0": {
+      "median": 0.11298551467109108,
+      "p2_5": 0.08391786531953528,
+      "p97_5": 0.12850984255544237,
+      "share_above_0": 1.0
+    },
+    "pre_diabetes | BMI | F2 minus F1": {
+      "median": 0.015243326503660393,
+      "p2_5": -0.011066036733089304,
+      "p97_5": 0.048922030880021755,
+      "share_above_0": 0.85
+    },
+    "pre_diabetes | BMI | F3 minus F1": {
+      "median": 0.022494197446218445,
+      "p2_5": -0.0011600001867532739,
+      "p97_5": 0.05325300910597683,
+      "share_above_0": 0.9
+    },
+    "pre_diabetes | BMI | F3a minus F1a": {
+      "median": 0.10539662173077025,
+      "p2_5": 0.07351065400071555,
+      "p97_5": 0.18891912937865002,
+      "share_above_0": 1.0
+    },
+    "pre_diabetes | HDL | F2 minus F0": {
+      "median": 0.022251097020718702,
+      "p2_5": -0.019493336452743086,
+      "p97_5": 0.05602315379446799,
+      "share_above_0": 0.85
+    },
+    "pre_diabetes | HDL | F2 minus F1": {
+      "median": -0.03333701947710277,
+      "p2_5": -0.059029108115055545,
+      "p97_5": 0.011250254726486728,
+      "share_above_0": 0.1
+    },
+    "pre_diabetes | HDL | F3 minus F1": {
+      "median": -0.02093996974185869,
+      "p2_5": -0.046452278068881914,
+      "p97_5": 0.01954905632038772,
+      "share_above_0": 0.2
+    },
+    "pre_diabetes | HDL | F3a minus F1a": {
+      "median": 0.02361631754089094,
+      "p2_5": -0.019095081733404233,
+      "p97_5": 0.06382297411808553,
+      "share_above_0": 0.85
+    },
+    "pre_diabetes | HbA1c (sanity) | F2 minus F0": {
+      "median": 0.005704098461542517,
+      "p2_5": -0.02114422861330374,
+      "p97_5": 0.024128238743372228,
+      "share_above_0": 0.7
+    },
+    "pre_diabetes | HbA1c (sanity) | F2 minus F1": {
+      "median": -0.022127028129504567,
+      "p2_5": -0.04854241637233278,
+      "p97_5": 1.45847905182123e-05,
+      "share_above_0": 0.05
+    },
+    "pre_diabetes | HbA1c (sanity) | F3 minus F1": {
+      "median": -0.0235740452644978,
+      "p2_5": -0.03820467749317864,
+      "p97_5": -0.000355694794955576,
+      "share_above_0": 0.05
+    },
+    "pre_diabetes | HbA1c (sanity) | F3a minus F1a": {
+      "median": -0.020535855844458883,
+      "p2_5": -0.039543693589459604,
+      "p97_5": -0.0030138339361620056,
+      "share_above_0": 0.0
+    },
+    "pre_diabetes | log C-peptide | F2 minus F0": {
+      "median": -0.01668964112579674,
+      "p2_5": -0.043873173799874474,
+      "p97_5": 0.01061533158722096,
+      "share_above_0": 0.2
+    },
+    "pre_diabetes | log C-peptide | F2 minus F1": {
+      "median": -0.053732113541933024,
+      "p2_5": -0.0770979758594311,
+      "p97_5": 0.056253758555212266,
+      "share_above_0": 0.1
+    },
+    "pre_diabetes | log C-peptide | F3 minus F1": {
+      "median": -0.02976231745685337,
+      "p2_5": -0.05443395241729287,
+      "p97_5": 0.07080515220973813,
+      "share_above_0": 0.1
+    },
+    "pre_diabetes | log C-peptide | F3a minus F1a": {
+      "median": -0.020579170671989555,
+      "p2_5": -0.05607756600476528,
+      "p97_5": 0.09924811496046673,
+      "share_above_0": 0.3
+    },
+    "pre_diabetes | log TG | F2 minus F0": {
+      "median": -0.059719898541547356,
+      "p2_5": -0.09060024556733531,
+      "p97_5": -0.02484261564719417,
+      "share_above_0": 0.0
+    },
+    "pre_diabetes | log TG | F2 minus F1": {
+      "median": -0.025881251330796384,
+      "p2_5": -0.06031494658074975,
+      "p97_5": 0.0012853064624709768,
+      "share_above_0": 0.1
+    },
+    "pre_diabetes | log TG | F3 minus F1": {
+      "median": -0.01862381856248524,
+      "p2_5": -0.046886609301885075,
+      "p97_5": 0.011589673132569452,
+      "share_above_0": 0.2
+    },
+    "pre_diabetes | log TG | F3a minus F1a": {
+      "median": -0.06091489684450241,
+      "p2_5": -0.08433701017575117,
+      "p97_5": -0.009551490345982695,
+      "share_above_0": 0.05
+    },
+    "pre_diabetes | log TG/HDL | F2 minus F0": {
+      "median": -0.04446850609229802,
+      "p2_5": -0.07823211280230358,
+      "p97_5": -0.012253599493345407,
+      "share_above_0": 0.0
+    },
+    "pre_diabetes | log TG/HDL | F2 minus F1": {
+      "median": -0.050103518196720265,
+      "p2_5": -0.08871576692856162,
+      "p97_5": -0.014206618544455079,
+      "share_above_0": 0.0
+    },
+    "pre_diabetes | log TG/HDL | F3 minus F1": {
+      "median": -0.029843489395944223,
+      "p2_5": -0.06752969305555026,
+      "p97_5": 0.0038102869188883365,
+      "share_above_0": 0.05
+    },
+    "pre_diabetes | log TG/HDL | F3a minus F1a": {
+      "median": -0.062745925982374,
+      "p2_5": -0.08503105743709324,
+      "p97_5": -0.01711001764758028,
+      "share_above_0": 0.0
+    },
+    "t2d_oral_non_insulin | BMI | F2 minus F0": {
+      "median": 0.05622728154447554,
+      "p2_5": 0.03744958829426541,
+      "p97_5": 0.07572526097733401,
+      "share_above_0": 1.0
+    },
+    "t2d_oral_non_insulin | BMI | F2 minus F1": {
+      "median": -0.009446528812234178,
+      "p2_5": -0.026878138942653538,
+      "p97_5": 0.015180277979862922,
+      "share_above_0": 0.3
+    },
+    "t2d_oral_non_insulin | BMI | F3 minus F1": {
+      "median": -0.0017529465927780263,
+      "p2_5": -0.020517447724113635,
+      "p97_5": 0.02043211444661757,
+      "share_above_0": 0.4
+    },
+    "t2d_oral_non_insulin | BMI | F3a minus F1a": {
+      "median": 0.0415699392419423,
+      "p2_5": 0.02319905924029688,
+      "p97_5": 0.06082201272978394,
+      "share_above_0": 1.0
+    },
+    "t2d_oral_non_insulin | HDL | F2 minus F0": {
+      "median": -0.029584435679606114,
+      "p2_5": -0.05145419133067599,
+      "p97_5": -0.021476856723385254,
+      "share_above_0": 0.0
+    },
+    "t2d_oral_non_insulin | HDL | F2 minus F1": {
+      "median": -0.05808808742172167,
+      "p2_5": -0.07567603722777555,
+      "p97_5": -0.03836573330030421,
+      "share_above_0": 0.0
+    },
+    "t2d_oral_non_insulin | HDL | F3 minus F1": {
+      "median": -0.05249890566494253,
+      "p2_5": -0.06800015134134436,
+      "p97_5": -0.03580779439276863,
+      "share_above_0": 0.0
+    },
+    "t2d_oral_non_insulin | HDL | F3a minus F1a": {
+      "median": -0.017464825496138814,
+      "p2_5": -0.03320392931137695,
+      "p97_5": -0.007444228412909942,
+      "share_above_0": 0.0
+    },
+    "t2d_oral_non_insulin | HbA1c (sanity) | F2 minus F0": {
+      "median": -0.029427667022295045,
+      "p2_5": -0.045409609146641,
+      "p97_5": -0.01751364803710781,
+      "share_above_0": 0.0
+    },
+    "t2d_oral_non_insulin | HbA1c (sanity) | F2 minus F1": {
+      "median": -0.04988755362560182,
+      "p2_5": -0.06630842769172365,
+      "p97_5": -0.019734583685874864,
+      "share_above_0": 0.0
+    },
+    "t2d_oral_non_insulin | HbA1c (sanity) | F3 minus F1": {
+      "median": -0.028873407811556506,
+      "p2_5": -0.04417501543412966,
+      "p97_5": -0.006946234572998195,
+      "share_above_0": 0.0
+    },
+    "t2d_oral_non_insulin | HbA1c (sanity) | F3a minus F1a": {
+      "median": -0.03669663213113983,
+      "p2_5": -0.054224024905863484,
+      "p97_5": -0.01538753534739137,
+      "share_above_0": 0.0
+    },
+    "t2d_oral_non_insulin | log C-peptide | F2 minus F0": {
+      "median": -0.059495204362077225,
+      "p2_5": -0.08684184660429803,
+      "p97_5": -0.04524979492214279,
+      "share_above_0": 0.0
+    },
+    "t2d_oral_non_insulin | log C-peptide | F2 minus F1": {
+      "median": -0.0541982601649853,
+      "p2_5": -0.07851745175236749,
+      "p97_5": -0.019457532805390476,
+      "share_above_0": 0.0
+    },
+    "t2d_oral_non_insulin | log C-peptide | F3 minus F1": {
+      "median": -0.05302680173870977,
+      "p2_5": -0.08874094166694416,
+      "p97_5": -0.024902918513200575,
+      "share_above_0": 0.0
+    },
+    "t2d_oral_non_insulin | log C-peptide | F3a minus F1a": {
+      "median": -0.05311717354594803,
+      "p2_5": -0.08649427730186195,
+      "p97_5": -0.03242773580486694,
+      "share_above_0": 0.0
+    },
+    "t2d_oral_non_insulin | log TG | F2 minus F0": {
+      "median": -0.03435079338713387,
+      "p2_5": -0.060700025122132135,
+      "p97_5": -0.01377901444310507,
+      "share_above_0": 0.0
+    },
+    "t2d_oral_non_insulin | log TG | F2 minus F1": {
+      "median": -0.031352362916280796,
+      "p2_5": -0.05839527597953867,
+      "p97_5": -0.016606301756926532,
+      "share_above_0": 0.0
+    },
+    "t2d_oral_non_insulin | log TG | F3 minus F1": {
+      "median": -0.0358192878918267,
+      "p2_5": -0.061520211596478885,
+      "p97_5": -0.022685271375630416,
+      "share_above_0": 0.0
+    },
+    "t2d_oral_non_insulin | log TG | F3a minus F1a": {
+      "median": -0.031508282477129446,
+      "p2_5": -0.05478111190701483,
+      "p97_5": -0.0044448136980792365,
+      "share_above_0": 0.05
+    },
+    "t2d_oral_non_insulin | log TG/HDL | F2 minus F0": {
+      "median": -0.029793354750548895,
+      "p2_5": -0.04834813115014755,
+      "p97_5": -0.006549326008286154,
+      "share_above_0": 0.0
+    },
+    "t2d_oral_non_insulin | log TG/HDL | F2 minus F1": {
+      "median": -0.033591759978921,
+      "p2_5": -0.05511550437152215,
+      "p97_5": 0.00040721104491163625,
+      "share_above_0": 0.05
+    },
+    "t2d_oral_non_insulin | log TG/HDL | F3 minus F1": {
+      "median": -0.034127489824363366,
+      "p2_5": -0.057247970771740056,
+      "p97_5": 0.0007917967473987028,
+      "share_above_0": 0.05
+    },
+    "t2d_oral_non_insulin | log TG/HDL | F3a minus F1a": {
+      "median": -0.017719704234893274,
+      "p2_5": -0.036360251361601,
+      "p97_5": 0.008806748809567602,
+      "share_above_0": 0.25
+    }
+  },
+  "contrasts": {
+    "healthy | per-fold-mean balanced accuracy | F2 minus F0": {
+      "median": 0.02940172352200532,
+      "p2_5": -0.0005123351986335539,
+      "p97_5": 0.06715951217421333,
+      "share_above_0": 0.95,
+      "share_above_gain_threshold": 0.4
+    },
+    "healthy | per-fold-mean balanced accuracy | F2 minus F1": {
+      "median": -0.0280638539119461,
+      "p2_5": -0.05290383490298989,
+      "p97_5": 0.008143365065212007,
+      "share_above_0": 0.05,
+      "share_above_gain_threshold": 0.0
+    },
+    "healthy | per-fold-mean balanced accuracy | F3 minus F1": {
+      "median": -0.02006875279590431,
+      "p2_5": -0.04891115834970305,
+      "p97_5": 0.00941531024309112,
+      "share_above_0": 0.1,
+      "share_above_gain_threshold": 0.0
+    },
+    "healthy | per-fold-mean balanced accuracy | F3a minus F1a": {
+      "median": 0.016038324272121596,
+      "p2_5": -0.009915450857275698,
+      "p97_5": 0.04239563445023136,
+      "share_above_0": 0.85,
+      "share_above_gain_threshold": 0.3
+    },
+    "healthy | per-fold-mean macro auroc | F2 minus F0": {
+      "median": 0.061875462539835724,
+      "p2_5": 0.03565434023572496,
+      "p97_5": 0.08239932439447649,
+      "share_above_0": 1.0,
+      "share_above_gain_threshold": 1.0
+    },
+    "healthy | per-fold-mean macro auroc | F2 minus F1": {
+      "median": -0.026206657583550397,
+      "p2_5": -0.04720756432839471,
+      "p97_5": -0.0006284092160105115,
+      "share_above_0": 0.05,
+      "share_above_gain_threshold": 0.0
+    },
+    "healthy | per-fold-mean macro auroc | F3 minus F1": {
+      "median": -0.016116725838994095,
+      "p2_5": -0.050178741965360096,
+      "p97_5": 0.006457109010174284,
+      "share_above_0": 0.1,
+      "share_above_gain_threshold": 0.0
+    },
+    "healthy | per-fold-mean macro auroc | F3a minus F1a": {
+      "median": 0.018575726825514838,
+      "p2_5": -0.005181125786720644,
+      "p97_5": 0.04852472804001274,
+      "share_above_0": 0.9,
+      "share_above_gain_threshold": 0.2
+    },
+    "insulin_dependent | per-fold-mean balanced accuracy | F2 minus F0": {
+      "median": -0.0063154138889433,
+      "p2_5": -0.10668717624967622,
+      "p97_5": 0.06377432956477067,
+      "share_above_0": 0.4,
+      "share_above_gain_threshold": 0.2
+    },
+    "insulin_dependent | per-fold-mean balanced accuracy | F2 minus F1": {
+      "median": -0.0187051761348436,
+      "p2_5": -0.09082904132904136,
+      "p97_5": 0.05276409701409693,
+      "share_above_0": 0.25,
+      "share_above_gain_threshold": 0.1
+    },
+    "insulin_dependent | per-fold-mean balanced accuracy | F3 minus F1": {
+      "median": 0.0008862433862434071,
+      "p2_5": -0.06329157647907649,
+      "p97_5": 0.05721772018830837,
+      "share_above_0": 0.55,
+      "share_above_gain_threshold": 0.15
+    },
+    "insulin_dependent | per-fold-mean balanced accuracy | F3a minus F1a": {
+      "median": -0.028834134275310702,
+      "p2_5": -0.08571735902985902,
+      "p97_5": 0.0395785304848604,
+      "share_above_0": 0.15,
+      "share_above_gain_threshold": 0.05
+    },
+    "insulin_dependent | per-fold-mean macro auroc | F2 minus F0": {
+      "median": -0.0063452812771747635,
+      "p2_5": -0.06399262657113419,
+      "p97_5": 0.04088620713464619,
+      "share_above_0": 0.35,
+      "share_above_gain_threshold": 0.15
+    },
+    "insulin_dependent | per-fold-mean macro auroc | F2 minus F1": {
+      "median": -0.008709564940189929,
+      "p2_5": -0.06904688242000587,
+      "p97_5": 0.011510238047820014,
+      "share_above_0": 0.4,
+      "share_above_gain_threshold": 0.0
+    },
+    "insulin_dependent | per-fold-mean macro auroc | F3 minus F1": {
+      "median": -0.0012306490763417388,
+      "p2_5": -0.0482693472964948,
+      "p97_5": 0.03577586228401744,
+      "share_above_0": 0.45,
+      "share_above_gain_threshold": 0.05
+    },
+    "insulin_dependent | per-fold-mean macro auroc | F3a minus F1a": {
+      "median": -0.02552497787957758,
+      "p2_5": -0.09370034757505094,
+      "p97_5": 0.006066143167410687,
+      "share_above_0": 0.15,
+      "share_above_gain_threshold": 0.0
+    },
+    "pre_diabetes | per-fold-mean balanced accuracy | F2 minus F0": {
+      "median": -0.003194362887146307,
+      "p2_5": -0.032072474383801834,
+      "p97_5": 0.01865157589255832,
+      "share_above_0": 0.45,
+      "share_above_gain_threshold": 0.0
+    },
+    "pre_diabetes | per-fold-mean balanced accuracy | F2 minus F1": {
+      "median": -0.04780947764747878,
+      "p2_5": -0.06924580577552941,
+      "p97_5": -0.003943630817494989,
+      "share_above_0": 0.05,
+      "share_above_gain_threshold": 0.0
+    },
+    "pre_diabetes | per-fold-mean balanced accuracy | F3 minus F1": {
+      "median": -0.02273476080227871,
+      "p2_5": -0.05243546551419089,
+      "p97_5": 0.022187279415984695,
+      "share_above_0": 0.15,
+      "share_above_gain_threshold": 0.05
+    },
+    "pre_diabetes | per-fold-mean balanced accuracy | F3a minus F1a": {
+      "median": -0.045628581331256524,
+      "p2_5": -0.08881117216996519,
+      "p97_5": -0.0026410484177810355,
+      "share_above_0": 0.05,
+      "share_above_gain_threshold": 0.0
+    },
+    "pre_diabetes | per-fold-mean macro auroc | F2 minus F0": {
+      "median": 0.024525621295754363,
+      "p2_5": -0.007203138222698214,
+      "p97_5": 0.039984689297850956,
+      "share_above_0": 0.85,
+      "share_above_gain_threshold": 0.2
+    },
+    "pre_diabetes | per-fold-mean macro auroc | F2 minus F1": {
+      "median": -0.043565824352361227,
+      "p2_5": -0.06733780392345837,
+      "p97_5": -0.016007137283681378,
+      "share_above_0": 0.0,
+      "share_above_gain_threshold": 0.0
+    },
+    "pre_diabetes | per-fold-mean macro auroc | F3 minus F1": {
+      "median": -0.024393846342712966,
+      "p2_5": -0.04269276414857692,
+      "p97_5": 0.006517476434281948,
+      "share_above_0": 0.05,
+      "share_above_gain_threshold": 0.0
+    },
+    "pre_diabetes | per-fold-mean macro auroc | F3a minus F1a": {
+      "median": -0.02417993325336959,
+      "p2_5": -0.058319025194038886,
+      "p97_5": -0.00025412350850922635,
+      "share_above_0": 0.05,
+      "share_above_gain_threshold": 0.0
+    },
+    "t2d_oral_non_insulin | per-fold-mean balanced accuracy | F1_tbr54 minus F1": {
+      "median": -0.004293063350788273,
+      "p2_5": -0.0183394331040157,
+      "p97_5": 0.013948306388098177,
+      "share_above_0": 0.3,
+      "share_above_gain_threshold": 0.0
+    },
+    "t2d_oral_non_insulin | per-fold-mean balanced accuracy | F2 minus F0": {
+      "median": 0.04841355306719053,
+      "p2_5": 0.01526614070543189,
+      "p97_5": 0.0762224202594119,
+      "share_above_0": 1.0,
+      "share_above_gain_threshold": 0.8
+    },
+    "t2d_oral_non_insulin | per-fold-mean balanced accuracy | F2 minus F1": {
+      "median": -0.003160849815552619,
+      "p2_5": -0.027548801776003433,
+      "p97_5": 0.0420880593290762,
+      "share_above_0": 0.5,
+      "share_above_gain_threshold": 0.1
+    },
+    "t2d_oral_non_insulin | per-fold-mean balanced accuracy | F2 minus F1_tbr54": {
+      "median": 0.0021286605493469057,
+      "p2_5": -0.02851924211414706,
+      "p97_5": 0.03416875010061971,
+      "share_above_0": 0.55,
+      "share_above_gain_threshold": 0.05
+    },
+    "t2d_oral_non_insulin | per-fold-mean balanced accuracy | F3 minus F1": {
+      "median": 0.021206654585597395,
+      "p2_5": -0.014964379383355778,
+      "p97_5": 0.0463171108622874,
+      "share_above_0": 0.9,
+      "share_above_gain_threshold": 0.15
+    },
+    "t2d_oral_non_insulin | per-fold-mean balanced accuracy | F3_tbr54 minus F1_tbr54": {
+      "median": 0.015122701183386572,
+      "p2_5": -0.018992246692125903,
+      "p97_5": 0.04323711809305363,
+      "share_above_0": 0.9,
+      "share_above_gain_threshold": 0.25
+    },
+    "t2d_oral_non_insulin | per-fold-mean balanced accuracy | F3a minus F1a": {
+      "median": 0.02488954246156569,
+      "p2_5": -0.010606525238409412,
+      "p97_5": 0.0583894405629611,
+      "share_above_0": 0.85,
+      "share_above_gain_threshold": 0.35
+    },
+    "t2d_oral_non_insulin | per-fold-mean macro auroc | F1_tbr54 minus F1": {
+      "median": -0.0036562709991517783,
+      "p2_5": -0.011857149163345727,
+      "p97_5": 0.002724929765912275,
+      "share_above_0": 0.15,
+      "share_above_gain_threshold": 0.0
+    },
+    "t2d_oral_non_insulin | per-fold-mean macro auroc | F2 minus F0": {
+      "median": 0.036978151710516716,
+      "p2_5": 0.011016355508470998,
+      "p97_5": 0.06685762295291003,
+      "share_above_0": 1.0,
+      "share_above_gain_threshold": 0.7
+    },
+    "t2d_oral_non_insulin | per-fold-mean macro auroc | F2 minus F1": {
+      "median": -0.01079973299016096,
+      "p2_5": -0.027454996950321574,
+      "p97_5": 0.01358111754033315,
+      "share_above_0": 0.2,
+      "share_above_gain_threshold": 0.0
+    },
+    "t2d_oral_non_insulin | per-fold-mean macro auroc | F2 minus F1_tbr54": {
+      "median": -0.0037490838542354465,
+      "p2_5": -0.02672830033891953,
+      "p97_5": 0.015401781075169835,
+      "share_above_0": 0.35,
+      "share_above_gain_threshold": 0.0
+    },
+    "t2d_oral_non_insulin | per-fold-mean macro auroc | F3 minus F1": {
+      "median": 0.00585764894805757,
+      "p2_5": -0.013276666945784287,
+      "p97_5": 0.023277572991340943,
+      "share_above_0": 0.65,
+      "share_above_gain_threshold": 0.0
+    },
+    "t2d_oral_non_insulin | per-fold-mean macro auroc | F3_tbr54 minus F1_tbr54": {
+      "median": 0.006626800361023588,
+      "p2_5": -0.014583679920772682,
+      "p97_5": 0.022988470173289307,
+      "share_above_0": 0.65,
+      "share_above_gain_threshold": 0.0
+    },
+    "t2d_oral_non_insulin | per-fold-mean macro auroc | F3a minus F1a": {
+      "median": 0.03258489880765347,
+      "p2_5": 0.0017011736206631075,
+      "p97_5": 0.052572102671784124,
+      "share_above_0": 0.95,
+      "share_above_gain_threshold": 0.6
+    }
+  },
+  "n_profiles": {
+    "healthy": "536",
+    "insulin_dependent": "160",
+    "pre_diabetes": "404",
+    "t2d_oral_non_insulin": "454"
+  },
+  "reuse_check_max_abs_difference_vs_07c": 5.551115123125783e-17,
+  "runtime_s": 83.8,
+  "seeds": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030,
+    2031,
+    2032,
+    2033,
+    2034,
+    2035,
+    2036,
+    2037,
+    2038,
+    2039,
+    2040,
+    2041,
+    2042,
+    2043,
+    2044,
+    2045
+  ],
+  "sensitivity_f1_tbr54": [
+    {
+      "contrast": "F1_tbr54 minus F1",
+      "median": -0.004293063350788273,
+      "metric": "per-fold-mean balanced accuracy",
+      "n_repeats": 20,
+      "p2_5": -0.0183394331040157,
+      "p97_5": 0.013948306388098177,
+      "share_above_0": 0.3,
+      "share_above_gain_threshold": 0.0
+    },
+    {
+      "contrast": "F3_tbr54 minus F1_tbr54",
+      "median": 0.015122701183386572,
+      "metric": "per-fold-mean balanced accuracy",
+      "n_repeats": 20,
+      "p2_5": -0.018992246692125903,
+      "p97_5": 0.04323711809305363,
+      "share_above_0": 0.9,
+      "share_above_gain_threshold": 0.25
+    },
+    {
+      "contrast": "F2 minus F1_tbr54",
+      "median": 0.0021286605493469057,
+      "metric": "per-fold-mean balanced accuracy",
+      "n_repeats": 20,
+      "p2_5": -0.02851924211414706,
+      "p97_5": 0.03416875010061971,
+      "share_above_0": 0.55,
+      "share_above_gain_threshold": 0.05
+    },
+    {
+      "contrast": "F1_tbr54 minus F1",
+      "median": -0.0036562709991517783,
+      "metric": "per-fold-mean macro auroc",
+      "n_repeats": 20,
+      "p2_5": -0.011857149163345727,
+      "p97_5": 0.002724929765912275,
+      "share_above_0": 0.15,
+      "share_above_gain_threshold": 0.0
+    },
+    {
+      "contrast": "F3_tbr54 minus F1_tbr54",
+      "median": 0.006626800361023588,
+      "metric": "per-fold-mean macro auroc",
+      "n_repeats": 20,
+      "p2_5": -0.014583679920772682,
+      "p97_5": 0.022988470173289307,
+      "share_above_0": 0.65,
+      "share_above_gain_threshold": 0.0
+    },
+    {
+      "contrast": "F2 minus F1_tbr54",
+      "median": -0.0037490838542354465,
+      "metric": "per-fold-mean macro auroc",
+      "n_repeats": 20,
+      "p2_5": -0.02672830033891953,
+      "p97_5": 0.015401781075169835,
+      "share_above_0": 0.35,
+      "share_above_gain_threshold": 0.0
+    }
+  ]
+}

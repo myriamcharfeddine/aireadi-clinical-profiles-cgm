@@ -1,0 +1,14 @@
+Metric,Definition and threshold,Denominator,In F1a,In F1
+Mean glucose,Mean of readings (mg/dL),All valid readings of the full record,yes,yes
+SD,"Standard deviation of readings (ddof = 1, mg/dL)",All valid readings of the full record,yes,yes
+CV,SD / mean x 100 (%),All valid readings of the full record,yes,yes
+TIR,"70 ≤ glucose ≤ 180 mg/dL, both bounds inclusive (%)",All valid readings of the full record,yes,yes
+TBR < 70,Glucose < 70 mg/dL (%),All valid readings of the full record,yes,yes
+TBR < 54,Glucose < 54 mg/dL (%),All valid readings of the full record,yes,no (added in one sensitivity analysis)
+TAR > 180,Glucose > 180 mg/dL (%),All valid readings of the full record,yes,yes
+TAR > 250,Glucose > 250 mg/dL (%),All valid readings of the full record,yes,yes
+GMI,3.31 + 0.02392 x mean glucose (%),All valid readings of the full record,no (linear in mean glucose),no
+MAGE,"Moving-average MAGE: crossings of 5- and 32-reading trailing means; excursions > 1 SD of the run, averaged (mg/dL)","Runs split at gaps > 30 min, shorter gaps interpolated; runs ≥ 6 h; run-length weighted",no,yes
+Autocorrelation,"Lags 1 h, 3 h, 24 h (24 h: full record only)",Observed reading pairs within runs (gaps > 30 min split runs),no,yes
+Circadian power share,Lomb-Scargle power in the 20 to 28 h band among periods of 2 to 28 h,All valid readings of the full record,no,yes
+Daily profile,"Hourly means on local time, centred (24 values); principal components to 80% of variance, at most 4, fit on training folds",All valid readings of the full record,no,yes

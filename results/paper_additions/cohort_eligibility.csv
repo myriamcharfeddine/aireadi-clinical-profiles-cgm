@@ -1,0 +1,6 @@
+step,rule,n_remaining,n_removed,n_healthy,n_pre_diabetes,n_t2d_oral_non_insulin,n_insulin_dependent,removed_healthy,removed_pre_diabetes,removed_t2d_oral_non_insulin,removed_insulin_dependent
+Processed in the multimodal parquet,All participants with any CGM or wearable row,1892,,655,459,562,216,,,,
+Recording span ≥ 108 h,First to last 5-minute row of any modality (48 h context + 48 h adaptation + 12 h evaluation),1730,162,603,434,506,187,52,25,56,29
+Still ≥ 108 h after boundary trimming,"Leading and trailing rows dropped while ≥ 20% of the rows in a 1-hour rolling window miss CGM, heart rate, respiration or steps",1703,27,590,429,503,181,13,5,<5,6
+At least one gap-free segment ≥ 49 h,"Split at gaps > 30 min (CGM) or > 60 min (heart rate, respiration, steps); segment ≥ 588 rows (48 h context + 1 h target)",1591,112,564,405,458,164,26,24,45,17
+"Split file (train, validation, test)",Every retained participant has at least one 48 h to 1 h forecast window; none excluded,1591,0,564,405,458,164,0,0,0,0

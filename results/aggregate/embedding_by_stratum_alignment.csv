@@ -1,0 +1,5 @@
+stratum,folds,folds_renumbered,median_agreement_heldout_vs_paper,min_agreement_heldout_vs_paper
+healthy,100,0,0.981651376146789,0.9333333333333333
+pre_diabetes,100,0,0.975,0.8765432098765432
+t2d_oral_non_insulin,100,37,0.945054945054945,0.8351648351648352
+insulin_dependent,100,31,0.859375,0.5

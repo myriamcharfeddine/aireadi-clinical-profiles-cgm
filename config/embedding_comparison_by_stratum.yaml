@@ -1,0 +1,63 @@
+# Analysis 07e: embedding comparison within each glycemic stratum, with the device-report baseline F1a (review Parts B,
+# C and E; logged in cgm-autoencoder/PREREGISTRATION.md on 2026-12-05 after review, before running). Models, grids,
+# inner CV, fold rule and alignment are those of analyses 07, 07b and 07c; only the strata and feature sets are new.
+
+strata:                    # stratum: [k, role]; k and the missing-data rule come from config/paper1.yaml (profiles)
+  healthy: [2, secondary]
+  pre_diabetes: [2, secondary]
+  t2d_oral_non_insulin: [3, primary]          # F0 to F3 checked against analysis 07c per fold
+  insulin_dependent: [3, exploratory]
+reuse_check_stratum: t2d_oral_non_insulin
+reuse_check_tolerance: 1.0e-12
+
+feature_sets:              # id: description (F2 uses the primary encoder)
+  F0: Mean glucose only
+  F1a: Device-report baseline (mean, SD, CV, TIR 70 to 180, TBR < 70, TBR < 54, TAR > 180, TAR > 250)
+  F1: Paper 1 extended summary features (analysis 07)
+  F2: Autoencoder embedding, primary encoder
+  F3: F1 plus F2
+  F3a: F1a plus F2
+sensitivity_sets:          # non-insulin T2D only (Part C): Paper 1 F1 with TBR < 54 added
+  F1_tbr54: F1 plus TBR < 54
+  F3_tbr54: F1 plus TBR < 54 plus F2
+sensitivity_stratum: t2d_oral_non_insulin
+
+device_report:             # F1a columns, in the order of Table S2
+  columns: [mean_glucose, sd_glucose, coefficient_of_variation_pct, time_in_range_pct, tbr_70_pct, tbr_54_pct, tar_180_pct, tar_250_pct]
+  tbr_severe_mgdl: 54.0    # TBR < 54 mg/dL (strict), percentage of all valid readings of the full record
+  tbr_severe_column: tbr_54_pct
+  check_tolerance: 1.0e-9  # recomputed TBR < 70 and reading counts must match the analysis 04 features
+
+contrasts:                 # [better, reference]
+  - [F3, F1]
+  - [F3a, F1a]
+  - [F2, F1]
+  - [F2, F0]
+sensitivity_contrasts:
+  - [F1_tbr54, F1]
+  - [F3_tbr54, F1_tbr54]
+  - [F2, F1_tbr54]
+
+targets:                   # name: column, transform, label; hba1c is a sanity target
+  bmi: {column: bmi_baseline, transform: none, label: BMI}
+  log_tg: {column: triglycerides_mgdl_baseline, transform: log, label: log TG}
+  hdl: {column: hdl_cholesterol_mgdl_baseline, transform: none, label: HDL}
+  log_tg_hdl: {column: tg_hdl_ratio, transform: log, label: log TG/HDL}
+  log_c_peptide: {column: c_peptide_ngml_baseline, transform: log, label: log C-peptide}
+  hba1c: {column: hba1c_percent_baseline, transform: none, label: HbA1c (sanity)}
+dated_labs: [triglycerides_mgdl_baseline, hdl_cholesterol_mgdl_baseline, tg_hdl_ratio, c_peptide_ngml_baseline, hba1c_percent_baseline]
+
+seed_start: 2026
+n_repeats: 20
+percentiles: [2.5, 50.0, 97.5]
+gain_threshold: 0.03
+n_jobs: 10
+threads_per_job: "1"
+
+outputs:
+  restricted_subdir: embedding_by_stratum
+  aggregate_prefix: embedding_by_stratum
+  numbers_name: 07e_embedding_comparison_by_stratum
+  paper_folder: paper_additions
+  table_profiles: table_embedding_by_stratum
+  table_continuous: table_embedding_by_stratum_continuous

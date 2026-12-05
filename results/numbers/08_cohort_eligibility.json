@@ -1,0 +1,30 @@
+{
+  "cgm_only_stages": {
+    "after_duration_floor": 1730,
+    "after_segmentation": 1687,
+    "after_trim": 1710,
+    "raw": 1892
+  },
+  "no_wearable_data_at_all": "0",
+  "no_wearable_data_removed": "0",
+  "removed_by_wearable_requirement": 96,
+  "removed_by_wearable_requirement_by_stratum": {
+    "healthy": "28",
+    "insulin_dependent": "8",
+    "pre_diabetes": "25",
+    "t2d_oral_non_insulin": "35"
+  },
+  "removed_total": 301,
+  "runtime_s": 41.1,
+  "split_counts": {
+    "test": 221,
+    "train": 1131,
+    "val": 239
+  },
+  "stages": {
+    "after_duration_floor": 1730,
+    "after_segmentation": 1591,
+    "after_trim": 1703,
+    "raw": 1892
+  }
+}

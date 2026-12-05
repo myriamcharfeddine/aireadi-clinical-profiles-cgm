@@ -1,0 +1,45 @@
+# December 2026 review additions (cgm-autoencoder/PREREGISTRATION.md, rows decided on 2026-12-05 after review).
+# Analyses 08 (cohort eligibility) and 09 (tables S2 and S6, Figure 1 workflow). Paths are relative to the
+# repository unless stated otherwise.
+
+outputs:
+  folder: paper_additions                 # results/paper_additions/
+
+# ---------- analysis 08: AI-READI cohort eligibility (Part A) ----------
+cohort_selection:
+  root_env: CGM_ROOT                      # folder holding SSM-CGM/ (the forecasting pipeline, imported read-only)
+  module_dir: SSM-CGM/Preprocessing       # cohort_selection.py, which wrote enriched_multimodal/cohort.csv
+  module_name: cohort_selection
+  static_features: enriched_multimodal/participant_static_features.parquet   # relative to AIREADI_DATA_DIR
+  cohort_csv: enriched_multimodal/cohort.csv
+  split_metadata: experiment_c_split_adapt6h_seed42/experiment_c_split_metadata.json
+  expected: {raw: 1892, after_duration_floor: 1730, after_trim: 1703, after_segmentation: 1591}
+  wearable_modalities: [hr, rr, activity]
+  cgm_modality: cgm
+  table_name: cohort_eligibility
+  sentences_name: cohort_eligibility_methods
+
+# ---------- analysis 09: Table S2, Table S6 and Figure 1 (Parts C, E, G) ----------
+gmi: {intercept: 3.31, slope: 0.02392}   # GMI (%) = 3.31 + 0.02392 x mean glucose (mg/dL); documented, not an input
+table_s2_name: table_s2_cgm_metrics
+table_s6_name: table_s6_target_n
+figure_1_name: figure_1_workflow
+grade_results: grade-validation/results  # aggregate GRADE outputs copied into this repository
+glucobench_summary: cgm-autoencoder/results/train_summary.json
+figure:
+  size: [15.0, 9.4]
+  dpi: 300
+  font_family: sans-serif
+  title_weight: bold
+  box_text_size: 8.6
+  header_text_size: 11
+  box_width: 0.3            # full-width box (axes fraction)
+  half_width: 0.128          # side-by-side boxes
+  half_offset: 0.082
+  box_pad: 0.008
+  line_width: 1.0
+  arrow_scale: 11
+  # colours come from config/paper1.yaml through cgmprofiles.plotting.style (summary palette: navy AI-READI,
+  # teal autoencoder, dark red GRADE, bright red for held-out participants)
+grade_config: grade-validation/code/grade_validation/config.py   # constants read (not imported) for the GRADE boxes
+temporal_labels: temporal_labels_days3                           # restricted parquet written by analysis 05 (row count only)

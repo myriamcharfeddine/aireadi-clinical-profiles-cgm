@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{AI-READI cohort eligibility, from processed participants to the analysis cohort.}
+\label{tab:cohort-eligibility}
+\begin{tabular}{lrrrrrr}
+\toprule
+Step & n & Removed & Healthy & Prediabetes & Non-insulin T2D & Insulin-treated T2D \\
+\midrule
+Processed in the multimodal parquet & 1892 &  & 655 & 459 & 562 & 216 \\
+Recording span $\geq$ 108 h & 1730 & 162 & 603 & 434 & 506 & 187 \\
+Still $\geq$ 108 h after boundary trimming & 1703 & 27 & 590 & 429 & 503 & 181 \\
+At least one gap-free segment $\geq$ 49 h & 1591 & 112 & 564 & 405 & 458 & 164 \\
+Split file (train, validation, test) & 1591 & 0 & 564 & 405 & 458 & 164 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\linewidth}\scriptsize
+Cohort selection of the forecasting pipeline (cohort\_selection.py), replayed on the same parquet. Steps 2 and 3 use CGM, heart rate, respiration and steps; with CGM as the only modality, 1,687 participants would pass, so 96 were removed by the wearable-data requirement alone. Counts of 1 to 4 are shown as $<$5.
+\end{minipage}
+\end{table}

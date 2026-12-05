@@ -1,0 +1,97 @@
+stratum,target,metric,contrast,n_repeats,median,p2_5,p97_5,share_above_0,share_above_gain_threshold
+healthy,BMI,R² of pooled out-of-fold predictions,F3 minus F1,20,-0.041407703116696615,-0.06372126845396897,-0.017835357160886217,0.0,0.0
+healthy,BMI,R² of pooled out-of-fold predictions,F3a minus F1a,20,-0.031010177272672412,-0.05165170665466974,-0.00773859831129744,0.05,0.0
+healthy,BMI,R² of pooled out-of-fold predictions,F2 minus F1,20,-0.05236411054010631,-0.08286145462917076,-0.028708848624478714,0.0,0.0
+healthy,BMI,R² of pooled out-of-fold predictions,F2 minus F0,20,0.03593294820671683,0.010305306012604038,0.0505110657688917,1.0,0.65
+healthy,log TG,R² of pooled out-of-fold predictions,F3 minus F1,20,-0.03650073182233926,-0.06620727423103437,-0.002633793025583522,0.05,0.0
+healthy,log TG,R² of pooled out-of-fold predictions,F3a minus F1a,20,-0.0364165047736999,-0.060466484917465875,0.0034822176413953337,0.05,0.0
+healthy,log TG,R² of pooled out-of-fold predictions,F2 minus F1,20,-0.042576813206656294,-0.07013904984489192,-0.0007655603274981174,0.05,0.0
+healthy,log TG,R² of pooled out-of-fold predictions,F2 minus F0,20,-0.050708089984687066,-0.0722682573564388,-0.02793241002965132,0.0,0.0
+healthy,HDL,R² of pooled out-of-fold predictions,F3 minus F1,20,-0.007791522010886398,-0.04010129882128254,0.008734786363831818,0.25,0.0
+healthy,HDL,R² of pooled out-of-fold predictions,F3a minus F1a,20,0.0430078161209928,0.012062769808014248,0.061267274528642404,1.0,0.8
+healthy,HDL,R² of pooled out-of-fold predictions,F2 minus F1,20,-0.011707366642564498,-0.04058507005933867,0.01269648973379946,0.2,0.0
+healthy,HDL,R² of pooled out-of-fold predictions,F2 minus F0,20,0.05036279369133145,0.018048739172819295,0.06487378427654619,1.0,0.85
+healthy,log TG/HDL,R² of pooled out-of-fold predictions,F3 minus F1,20,-0.022843013225110564,-0.051194869058503775,0.010235481728259688,0.15,0.0
+healthy,log TG/HDL,R² of pooled out-of-fold predictions,F3a minus F1a,20,-0.01074705024807171,-0.043688712441778,0.02674029231713251,0.3,0.05
+healthy,log TG/HDL,R² of pooled out-of-fold predictions,F2 minus F1,20,-0.026325499715555478,-0.05499883501485379,0.00810783055356001,0.05,0.0
+healthy,log TG/HDL,R² of pooled out-of-fold predictions,F2 minus F0,20,-0.01850191519042549,-0.036107687381019424,0.006870985684467134,0.1,0.0
+healthy,log C-peptide,R² of pooled out-of-fold predictions,F3 minus F1,20,-0.06596203342465773,-0.09588289065731952,-0.03643962752690907,0.0,0.0
+healthy,log C-peptide,R² of pooled out-of-fold predictions,F3a minus F1a,20,-0.063877729910503,-0.09323202768124604,-0.03571833526695359,0.0,0.0
+healthy,log C-peptide,R² of pooled out-of-fold predictions,F2 minus F1,20,-0.09027059493538508,-0.11466958827846828,-0.051437164141684845,0.0,0.0
+healthy,log C-peptide,R² of pooled out-of-fold predictions,F2 minus F0,20,-0.043794403032136386,-0.08753019380052436,-0.015372912750970039,0.0,0.0
+healthy,HbA1c (sanity),R² of pooled out-of-fold predictions,F3 minus F1,20,-0.03441243742918515,-0.06279152387904122,-0.010226500685646352,0.0,0.0
+healthy,HbA1c (sanity),R² of pooled out-of-fold predictions,F3a minus F1a,20,-0.04342191782702237,-0.06378793779119493,-0.022631928954057644,0.0,0.0
+healthy,HbA1c (sanity),R² of pooled out-of-fold predictions,F2 minus F1,20,-0.028235771190148584,-0.057182297775349,-0.0016660813252480605,0.05,0.0
+healthy,HbA1c (sanity),R² of pooled out-of-fold predictions,F2 minus F0,20,-0.03113256163782796,-0.05632333319885225,-0.0119840943194565,0.0,0.0
+pre_diabetes,BMI,R² of pooled out-of-fold predictions,F3 minus F1,20,0.022494197446218445,-0.0011600001867532739,0.05325300910597683,0.9,0.25
+pre_diabetes,BMI,R² of pooled out-of-fold predictions,F3a minus F1a,20,0.10539662173077025,0.07351065400071555,0.18891912937865002,1.0,1.0
+pre_diabetes,BMI,R² of pooled out-of-fold predictions,F2 minus F1,20,0.015243326503660393,-0.011066036733089304,0.048922030880021755,0.85,0.25
+pre_diabetes,BMI,R² of pooled out-of-fold predictions,F2 minus F0,20,0.11298551467109108,0.08391786531953528,0.12850984255544237,1.0,1.0
+pre_diabetes,log TG,R² of pooled out-of-fold predictions,F3 minus F1,20,-0.01862381856248524,-0.046886609301885075,0.011589673132569452,0.2,0.0
+pre_diabetes,log TG,R² of pooled out-of-fold predictions,F3a minus F1a,20,-0.06091489684450241,-0.08433701017575117,-0.009551490345982695,0.05,0.0
+pre_diabetes,log TG,R² of pooled out-of-fold predictions,F2 minus F1,20,-0.025881251330796384,-0.06031494658074975,0.0012853064624709768,0.1,0.0
+pre_diabetes,log TG,R² of pooled out-of-fold predictions,F2 minus F0,20,-0.059719898541547356,-0.09060024556733531,-0.02484261564719417,0.0,0.0
+pre_diabetes,HDL,R² of pooled out-of-fold predictions,F3 minus F1,20,-0.02093996974185869,-0.046452278068881914,0.01954905632038772,0.2,0.0
+pre_diabetes,HDL,R² of pooled out-of-fold predictions,F3a minus F1a,20,0.02361631754089094,-0.019095081733404233,0.06382297411808553,0.85,0.45
+pre_diabetes,HDL,R² of pooled out-of-fold predictions,F2 minus F1,20,-0.03333701947710277,-0.059029108115055545,0.011250254726486728,0.1,0.0
+pre_diabetes,HDL,R² of pooled out-of-fold predictions,F2 minus F0,20,0.022251097020718702,-0.019493336452743086,0.05602315379446799,0.85,0.4
+pre_diabetes,log TG/HDL,R² of pooled out-of-fold predictions,F3 minus F1,20,-0.029843489395944223,-0.06752969305555026,0.0038102869188883365,0.05,0.0
+pre_diabetes,log TG/HDL,R² of pooled out-of-fold predictions,F3a minus F1a,20,-0.062745925982374,-0.08503105743709324,-0.01711001764758028,0.0,0.0
+pre_diabetes,log TG/HDL,R² of pooled out-of-fold predictions,F2 minus F1,20,-0.050103518196720265,-0.08871576692856162,-0.014206618544455079,0.0,0.0
+pre_diabetes,log TG/HDL,R² of pooled out-of-fold predictions,F2 minus F0,20,-0.04446850609229802,-0.07823211280230358,-0.012253599493345407,0.0,0.0
+pre_diabetes,log C-peptide,R² of pooled out-of-fold predictions,F3 minus F1,20,-0.02976231745685337,-0.05443395241729287,0.07080515220973813,0.1,0.1
+pre_diabetes,log C-peptide,R² of pooled out-of-fold predictions,F3a minus F1a,20,-0.020579170671989555,-0.05607756600476528,0.09924811496046673,0.3,0.15
+pre_diabetes,log C-peptide,R² of pooled out-of-fold predictions,F2 minus F1,20,-0.053732113541933024,-0.0770979758594311,0.056253758555212266,0.1,0.05
+pre_diabetes,log C-peptide,R² of pooled out-of-fold predictions,F2 minus F0,20,-0.01668964112579674,-0.043873173799874474,0.01061533158722096,0.2,0.0
+pre_diabetes,HbA1c (sanity),R² of pooled out-of-fold predictions,F3 minus F1,20,-0.0235740452644978,-0.03820467749317864,-0.000355694794955576,0.05,0.0
+pre_diabetes,HbA1c (sanity),R² of pooled out-of-fold predictions,F3a minus F1a,20,-0.020535855844458883,-0.039543693589459604,-0.0030138339361620056,0.0,0.0
+pre_diabetes,HbA1c (sanity),R² of pooled out-of-fold predictions,F2 minus F1,20,-0.022127028129504567,-0.04854241637233278,1.45847905182123e-05,0.05,0.0
+pre_diabetes,HbA1c (sanity),R² of pooled out-of-fold predictions,F2 minus F0,20,0.005704098461542517,-0.02114422861330374,0.024128238743372228,0.7,0.0
+t2d_oral_non_insulin,BMI,R² of pooled out-of-fold predictions,F3 minus F1,20,-0.0017529465927780263,-0.020517447724113635,0.02043211444661757,0.4,0.0
+t2d_oral_non_insulin,BMI,R² of pooled out-of-fold predictions,F3a minus F1a,20,0.0415699392419423,0.02319905924029688,0.06082201272978394,1.0,0.85
+t2d_oral_non_insulin,BMI,R² of pooled out-of-fold predictions,F2 minus F1,20,-0.009446528812234178,-0.026878138942653538,0.015180277979862922,0.3,0.0
+t2d_oral_non_insulin,BMI,R² of pooled out-of-fold predictions,F2 minus F0,20,0.05622728154447554,0.03744958829426541,0.07572526097733401,1.0,1.0
+t2d_oral_non_insulin,log TG,R² of pooled out-of-fold predictions,F3 minus F1,20,-0.0358192878918267,-0.061520211596478885,-0.022685271375630416,0.0,0.0
+t2d_oral_non_insulin,log TG,R² of pooled out-of-fold predictions,F3a minus F1a,20,-0.031508282477129446,-0.05478111190701483,-0.0044448136980792365,0.05,0.0
+t2d_oral_non_insulin,log TG,R² of pooled out-of-fold predictions,F2 minus F1,20,-0.031352362916280796,-0.05839527597953867,-0.016606301756926532,0.0,0.0
+t2d_oral_non_insulin,log TG,R² of pooled out-of-fold predictions,F2 minus F0,20,-0.03435079338713387,-0.060700025122132135,-0.01377901444310507,0.0,0.0
+t2d_oral_non_insulin,HDL,R² of pooled out-of-fold predictions,F3 minus F1,20,-0.05249890566494253,-0.06800015134134436,-0.03580779439276863,0.0,0.0
+t2d_oral_non_insulin,HDL,R² of pooled out-of-fold predictions,F3a minus F1a,20,-0.017464825496138814,-0.03320392931137695,-0.007444228412909942,0.0,0.0
+t2d_oral_non_insulin,HDL,R² of pooled out-of-fold predictions,F2 minus F1,20,-0.05808808742172167,-0.07567603722777555,-0.03836573330030421,0.0,0.0
+t2d_oral_non_insulin,HDL,R² of pooled out-of-fold predictions,F2 minus F0,20,-0.029584435679606114,-0.05145419133067599,-0.021476856723385254,0.0,0.0
+t2d_oral_non_insulin,log TG/HDL,R² of pooled out-of-fold predictions,F3 minus F1,20,-0.034127489824363366,-0.057247970771740056,0.0007917967473987028,0.05,0.0
+t2d_oral_non_insulin,log TG/HDL,R² of pooled out-of-fold predictions,F3a minus F1a,20,-0.017719704234893274,-0.036360251361601,0.008806748809567602,0.25,0.0
+t2d_oral_non_insulin,log TG/HDL,R² of pooled out-of-fold predictions,F2 minus F1,20,-0.033591759978921,-0.05511550437152215,0.00040721104491163625,0.05,0.0
+t2d_oral_non_insulin,log TG/HDL,R² of pooled out-of-fold predictions,F2 minus F0,20,-0.029793354750548895,-0.04834813115014755,-0.006549326008286154,0.0,0.0
+t2d_oral_non_insulin,log C-peptide,R² of pooled out-of-fold predictions,F3 minus F1,20,-0.05302680173870977,-0.08874094166694416,-0.024902918513200575,0.0,0.0
+t2d_oral_non_insulin,log C-peptide,R² of pooled out-of-fold predictions,F3a minus F1a,20,-0.05311717354594803,-0.08649427730186195,-0.03242773580486694,0.0,0.0
+t2d_oral_non_insulin,log C-peptide,R² of pooled out-of-fold predictions,F2 minus F1,20,-0.0541982601649853,-0.07851745175236749,-0.019457532805390476,0.0,0.0
+t2d_oral_non_insulin,log C-peptide,R² of pooled out-of-fold predictions,F2 minus F0,20,-0.059495204362077225,-0.08684184660429803,-0.04524979492214279,0.0,0.0
+t2d_oral_non_insulin,HbA1c (sanity),R² of pooled out-of-fold predictions,F3 minus F1,20,-0.028873407811556506,-0.04417501543412966,-0.006946234572998195,0.0,0.0
+t2d_oral_non_insulin,HbA1c (sanity),R² of pooled out-of-fold predictions,F3a minus F1a,20,-0.03669663213113983,-0.054224024905863484,-0.01538753534739137,0.0,0.0
+t2d_oral_non_insulin,HbA1c (sanity),R² of pooled out-of-fold predictions,F2 minus F1,20,-0.04988755362560182,-0.06630842769172365,-0.019734583685874864,0.0,0.0
+t2d_oral_non_insulin,HbA1c (sanity),R² of pooled out-of-fold predictions,F2 minus F0,20,-0.029427667022295045,-0.045409609146641,-0.01751364803710781,0.0,0.0
+insulin_dependent,BMI,R² of pooled out-of-fold predictions,F3 minus F1,20,-0.08179575103824743,-0.1321093224621696,-0.04811993759610208,0.0,0.0
+insulin_dependent,BMI,R² of pooled out-of-fold predictions,F3a minus F1a,20,-0.08165616858635227,-0.13882918005633427,-0.0065894542695592116,0.05,0.0
+insulin_dependent,BMI,R² of pooled out-of-fold predictions,F2 minus F1,20,-0.05908643333237429,-0.1313690854682759,-0.023212081120894013,0.0,0.0
+insulin_dependent,BMI,R² of pooled out-of-fold predictions,F2 minus F0,20,-0.06402963471987866,-0.133006027408979,-0.022200854641465033,0.0,0.0
+insulin_dependent,log TG,R² of pooled out-of-fold predictions,F3 minus F1,20,-0.009978158068265408,-0.0498515776037778,0.037230351211632824,0.4,0.1
+insulin_dependent,log TG,R² of pooled out-of-fold predictions,F3a minus F1a,20,-7.551360383539762e-05,-0.0683985950262016,0.06107951527703094,0.5,0.2
+insulin_dependent,log TG,R² of pooled out-of-fold predictions,F2 minus F1,20,0.006763030747230836,-0.09007743285162426,0.05893499222520394,0.7,0.25
+insulin_dependent,log TG,R² of pooled out-of-fold predictions,F2 minus F0,20,-0.03944555154434848,-0.13639166147436968,0.01217031649588484,0.15,0.0
+insulin_dependent,HDL,R² of pooled out-of-fold predictions,F3 minus F1,20,0.053752554307083866,-0.014434385790566717,0.09198227568208495,0.95,0.75
+insulin_dependent,HDL,R² of pooled out-of-fold predictions,F3a minus F1a,20,0.06334517044048221,-0.004902753340911753,0.11886294191213256,0.95,0.8
+insulin_dependent,HDL,R² of pooled out-of-fold predictions,F2 minus F1,20,0.0799942026910902,0.004414117892289177,0.11428145187184152,0.95,0.9
+insulin_dependent,HDL,R² of pooled out-of-fold predictions,F2 minus F0,20,0.050701590599428026,-0.019588404245011744,0.08515791451615969,0.9,0.7
+insulin_dependent,log TG/HDL,R² of pooled out-of-fold predictions,F3 minus F1,20,0.005481198615291061,-0.030450905248352683,0.05486577949505494,0.7,0.2
+insulin_dependent,log TG/HDL,R² of pooled out-of-fold predictions,F3a minus F1a,20,0.009237417064468845,-0.07588225338766236,0.057512534114864275,0.55,0.3
+insulin_dependent,log TG/HDL,R² of pooled out-of-fold predictions,F2 minus F1,20,0.02398016851507584,-0.06525527553047752,0.0812605941429066,0.9,0.45
+insulin_dependent,log TG/HDL,R² of pooled out-of-fold predictions,F2 minus F0,20,-0.011662731484904654,-0.09958174386445524,0.01599721196741065,0.25,0.0
+insulin_dependent,log C-peptide,R² of pooled out-of-fold predictions,F3 minus F1,20,0.043845631032129184,0.008413486909757042,0.09995937119652133,1.0,0.8
+insulin_dependent,log C-peptide,R² of pooled out-of-fold predictions,F3a minus F1a,20,0.08046131544006774,0.029900482181129985,0.13869184646114063,1.0,0.95
+insulin_dependent,log C-peptide,R² of pooled out-of-fold predictions,F2 minus F1,20,0.04126976238675889,0.0010043472712491508,0.10589306913338788,0.95,0.75
+insulin_dependent,log C-peptide,R² of pooled out-of-fold predictions,F2 minus F0,20,0.19592102788736004,0.12975780938381207,0.25168865355700537,1.0,1.0
+insulin_dependent,HbA1c (sanity),R² of pooled out-of-fold predictions,F3 minus F1,20,0.007438113575460814,-0.02362458942299124,0.051531280902763064,0.65,0.1
+insulin_dependent,HbA1c (sanity),R² of pooled out-of-fold predictions,F3a minus F1a,20,0.011245064251499182,-0.034681830804097896,0.05915522595120129,0.6,0.15
+insulin_dependent,HbA1c (sanity),R² of pooled out-of-fold predictions,F2 minus F1,20,0.014318158585461593,-0.01584667171510374,0.057935575169940155,0.7,0.1
+insulin_dependent,HbA1c (sanity),R² of pooled out-of-fold predictions,F2 minus F0,20,-0.011826873964624895,-0.05484446696040178,0.017218116799577583,0.15,0.0

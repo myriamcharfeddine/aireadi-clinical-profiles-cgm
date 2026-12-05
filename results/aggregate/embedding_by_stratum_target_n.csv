@@ -1,0 +1,53 @@
+cohort,branch,target,n_analyzable,n_missing,rule
+AI-READI,"07e profiles, Healthy",C1 to C2,536,26,complete cases on the six inputs (Paper 1)
+AI-READI,"07e profiles, Healthy",input: Age,536,0,excluded (complete cases)
+AI-READI,"07e profiles, Healthy",input: BMI,536,0,excluded (complete cases)
+AI-READI,"07e profiles, Healthy",input: HbA1c,536,0,excluded (complete cases)
+AI-READI,"07e profiles, Healthy",input: C-peptide,536,0,excluded (complete cases)
+AI-READI,"07e profiles, Healthy",input: Triglyceride-to-HDL ratio,536,0,excluded (complete cases)
+AI-READI,"07e profiles, Healthy",input: Waist-to-hip ratio,536,0,excluded (complete cases)
+AI-READI,"07e continuous, Healthy",BMI,561,<5,missing at baseline
+AI-READI,"07e continuous, Healthy",log TG,540,22,lab dated after the last CGM reading set to missing
+AI-READI,"07e continuous, Healthy",HDL,540,22,lab dated after the last CGM reading set to missing
+AI-READI,"07e continuous, Healthy",log TG/HDL,540,22,lab dated after the last CGM reading set to missing
+AI-READI,"07e continuous, Healthy",log C-peptide,539,23,lab dated after the last CGM reading set to missing
+AI-READI,"07e continuous, Healthy",HbA1c (sanity),539,23,lab dated after the last CGM reading set to missing
+AI-READI,"07e profiles, Prediabetes",C1 to C2,404,0,missing inputs imputed (iterative imputation fit on the training fold); labs after the last CGM reading set to missing
+AI-READI,"07e profiles, Prediabetes",input: Age,404,0,"imputed, not excluded"
+AI-READI,"07e profiles, Prediabetes",input: BMI,403,<5,"imputed, not excluded"
+AI-READI,"07e profiles, Prediabetes",input: HbA1c,386,18,"imputed, not excluded"
+AI-READI,"07e profiles, Prediabetes",input: C-peptide,390,14,"imputed, not excluded"
+AI-READI,"07e profiles, Prediabetes",input: Triglyceride-to-HDL ratio,390,14,"imputed, not excluded"
+AI-READI,"07e profiles, Prediabetes",input: Waist-to-hip ratio,402,<5,"imputed, not excluded"
+AI-READI,"07e continuous, Prediabetes",BMI,403,<5,missing at baseline
+AI-READI,"07e continuous, Prediabetes",log TG,390,14,lab dated after the last CGM reading set to missing
+AI-READI,"07e continuous, Prediabetes",HDL,390,14,lab dated after the last CGM reading set to missing
+AI-READI,"07e continuous, Prediabetes",log TG/HDL,390,14,lab dated after the last CGM reading set to missing
+AI-READI,"07e continuous, Prediabetes",log C-peptide,390,14,lab dated after the last CGM reading set to missing
+AI-READI,"07e continuous, Prediabetes",HbA1c (sanity),386,18,lab dated after the last CGM reading set to missing
+AI-READI,"07e profiles, Non-insulin T2D",C1 to C3,454,0,missing inputs imputed (iterative imputation fit on the training fold); labs after the last CGM reading set to missing
+AI-READI,"07e profiles, Non-insulin T2D",input: Age,454,0,"imputed, not excluded"
+AI-READI,"07e profiles, Non-insulin T2D",input: BMI,454,0,"imputed, not excluded"
+AI-READI,"07e profiles, Non-insulin T2D",input: HbA1c,425,29,"imputed, not excluded"
+AI-READI,"07e profiles, Non-insulin T2D",input: C-peptide,429,25,"imputed, not excluded"
+AI-READI,"07e profiles, Non-insulin T2D",input: Triglyceride-to-HDL ratio,431,23,"imputed, not excluded"
+AI-READI,"07e profiles, Non-insulin T2D",input: Waist-to-hip ratio,453,<5,"imputed, not excluded"
+AI-READI,"07e continuous, Non-insulin T2D",BMI,454,0,missing at baseline
+AI-READI,"07e continuous, Non-insulin T2D",log TG,431,23,lab dated after the last CGM reading set to missing
+AI-READI,"07e continuous, Non-insulin T2D",HDL,431,23,lab dated after the last CGM reading set to missing
+AI-READI,"07e continuous, Non-insulin T2D",log TG/HDL,431,23,lab dated after the last CGM reading set to missing
+AI-READI,"07e continuous, Non-insulin T2D",log C-peptide,429,25,lab dated after the last CGM reading set to missing
+AI-READI,"07e continuous, Non-insulin T2D",HbA1c (sanity),425,29,lab dated after the last CGM reading set to missing
+AI-READI,"07e profiles, Insulin-treated T2D",C1 to C3,160,0,missing inputs imputed (iterative imputation fit on the training fold); labs after the last CGM reading set to missing
+AI-READI,"07e profiles, Insulin-treated T2D",input: Age,160,0,"imputed, not excluded"
+AI-READI,"07e profiles, Insulin-treated T2D",input: BMI,159,<5,"imputed, not excluded"
+AI-READI,"07e profiles, Insulin-treated T2D",input: HbA1c,151,9,"imputed, not excluded"
+AI-READI,"07e profiles, Insulin-treated T2D",input: C-peptide,152,8,"imputed, not excluded"
+AI-READI,"07e profiles, Insulin-treated T2D",input: Triglyceride-to-HDL ratio,152,8,"imputed, not excluded"
+AI-READI,"07e profiles, Insulin-treated T2D",input: Waist-to-hip ratio,158,<5,"imputed, not excluded"
+AI-READI,"07e continuous, Insulin-treated T2D",BMI,159,<5,missing at baseline
+AI-READI,"07e continuous, Insulin-treated T2D",log TG,152,8,lab dated after the last CGM reading set to missing
+AI-READI,"07e continuous, Insulin-treated T2D",HDL,152,8,lab dated after the last CGM reading set to missing
+AI-READI,"07e continuous, Insulin-treated T2D",log TG/HDL,152,8,lab dated after the last CGM reading set to missing
+AI-READI,"07e continuous, Insulin-treated T2D",log C-peptide,152,8,lab dated after the last CGM reading set to missing
+AI-READI,"07e continuous, Insulin-treated T2D",HbA1c (sanity),151,9,lab dated after the last CGM reading set to missing

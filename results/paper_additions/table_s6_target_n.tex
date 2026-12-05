@@ -1,0 +1,114 @@
+\begin{table}[htbp]
+\centering
+\footnotesize
+\caption{Analyzable and missing n by analysis branch and target, AI-READI and GRADE.}
+\label{tab:s6-target-n}
+\begin{tabular}{p{1.4cm}p{4.4cm}p{3.2cm}p{1.4cm}p{1.2cm}p{4.8cm}}
+\toprule
+Cohort & Analysis branch & Target & Analyzable n & Missing n & Missingness rule \\
+\midrule
+AI-READI & Paper 1 profiles and CGM branch, Non-insulin T2D & C1 to C3; CGM groups & 458 & 0 & all participants in the split file; missing inputs imputed \\
+AI-READI & Paper 1 profiles and CGM to clinical prediction, Non-insulin T2D & input: Age & 458 & 0 & imputed for profiles; observed values only for prediction; labs after the last CGM reading set to missing \\
+AI-READI & Paper 1 profiles and CGM to clinical prediction, Non-insulin T2D & input: BMI & 458 & 0 & imputed for profiles; observed values only for prediction; labs after the last CGM reading set to missing \\
+AI-READI & Paper 1 profiles and CGM to clinical prediction, Non-insulin T2D & input: HbA1c & 428 & 30 & imputed for profiles; observed values only for prediction; labs after the last CGM reading set to missing \\
+AI-READI & Paper 1 profiles and CGM to clinical prediction, Non-insulin T2D & input: C-peptide & 433 & 25 & imputed for profiles; observed values only for prediction; labs after the last CGM reading set to missing \\
+AI-READI & Paper 1 profiles and CGM to clinical prediction, Non-insulin T2D & input: Triglyceride-to-HDL ratio & 435 & 23 & imputed for profiles; observed values only for prediction; labs after the last CGM reading set to missing \\
+AI-READI & Paper 1 profiles and CGM to clinical prediction, Non-insulin T2D & input: Waist-to-hip ratio & 457 & $<$5 & imputed for profiles; observed values only for prediction; labs after the last CGM reading set to missing \\
+AI-READI & 07e profiles, Healthy & C1 to C2 & 536 & 26 & complete cases on the six inputs (Paper 1) \\
+AI-READI & 07e profiles, Healthy & input: Age & 536 & 0 & excluded (complete cases) \\
+AI-READI & 07e profiles, Healthy & input: BMI & 536 & 0 & excluded (complete cases) \\
+AI-READI & 07e profiles, Healthy & input: HbA1c & 536 & 0 & excluded (complete cases) \\
+AI-READI & 07e profiles, Healthy & input: C-peptide & 536 & 0 & excluded (complete cases) \\
+AI-READI & 07e profiles, Healthy & input: Triglyceride-to-HDL ratio & 536 & 0 & excluded (complete cases) \\
+AI-READI & 07e profiles, Healthy & input: Waist-to-hip ratio & 536 & 0 & excluded (complete cases) \\
+AI-READI & 07e continuous, Healthy & BMI & 561 & $<$5 & missing at baseline \\
+AI-READI & 07e continuous, Healthy & log TG & 540 & 22 & lab dated after the last CGM reading set to missing \\
+AI-READI & 07e continuous, Healthy & HDL & 540 & 22 & lab dated after the last CGM reading set to missing \\
+AI-READI & 07e continuous, Healthy & log TG/HDL & 540 & 22 & lab dated after the last CGM reading set to missing \\
+AI-READI & 07e continuous, Healthy & log C-peptide & 539 & 23 & lab dated after the last CGM reading set to missing \\
+AI-READI & 07e continuous, Healthy & HbA1c (sanity) & 539 & 23 & lab dated after the last CGM reading set to missing \\
+AI-READI & 07e profiles, Prediabetes & C1 to C2 & 404 & 0 & missing inputs imputed (iterative imputation fit on the training fold); labs after the last CGM reading set to missing \\
+AI-READI & 07e profiles, Prediabetes & input: Age & 404 & 0 & imputed, not excluded \\
+AI-READI & 07e profiles, Prediabetes & input: BMI & 403 & $<$5 & imputed, not excluded \\
+AI-READI & 07e profiles, Prediabetes & input: HbA1c & 386 & 18 & imputed, not excluded \\
+AI-READI & 07e profiles, Prediabetes & input: C-peptide & 390 & 14 & imputed, not excluded \\
+AI-READI & 07e profiles, Prediabetes & input: Triglyceride-to-HDL ratio & 390 & 14 & imputed, not excluded \\
+AI-READI & 07e profiles, Prediabetes & input: Waist-to-hip ratio & 402 & $<$5 & imputed, not excluded \\
+AI-READI & 07e continuous, Prediabetes & BMI & 403 & $<$5 & missing at baseline \\
+AI-READI & 07e continuous, Prediabetes & log TG & 390 & 14 & lab dated after the last CGM reading set to missing \\
+AI-READI & 07e continuous, Prediabetes & HDL & 390 & 14 & lab dated after the last CGM reading set to missing \\
+AI-READI & 07e continuous, Prediabetes & log TG/HDL & 390 & 14 & lab dated after the last CGM reading set to missing \\
+AI-READI & 07e continuous, Prediabetes & log C-peptide & 390 & 14 & lab dated after the last CGM reading set to missing \\
+AI-READI & 07e continuous, Prediabetes & HbA1c (sanity) & 386 & 18 & lab dated after the last CGM reading set to missing \\
+AI-READI & 07e profiles, Non-insulin T2D & C1 to C3 & 454 & 0 & missing inputs imputed (iterative imputation fit on the training fold); labs after the last CGM reading set to missing \\
+AI-READI & 07e profiles, Non-insulin T2D & input: Age & 454 & 0 & imputed, not excluded \\
+AI-READI & 07e profiles, Non-insulin T2D & input: BMI & 454 & 0 & imputed, not excluded \\
+AI-READI & 07e profiles, Non-insulin T2D & input: HbA1c & 425 & 29 & imputed, not excluded \\
+AI-READI & 07e profiles, Non-insulin T2D & input: C-peptide & 429 & 25 & imputed, not excluded \\
+AI-READI & 07e profiles, Non-insulin T2D & input: Triglyceride-to-HDL ratio & 431 & 23 & imputed, not excluded \\
+AI-READI & 07e profiles, Non-insulin T2D & input: Waist-to-hip ratio & 453 & $<$5 & imputed, not excluded \\
+AI-READI & 07e continuous, Non-insulin T2D & BMI & 454 & 0 & missing at baseline \\
+AI-READI & 07e continuous, Non-insulin T2D & log TG & 431 & 23 & lab dated after the last CGM reading set to missing \\
+AI-READI & 07e continuous, Non-insulin T2D & HDL & 431 & 23 & lab dated after the last CGM reading set to missing \\
+AI-READI & 07e continuous, Non-insulin T2D & log TG/HDL & 431 & 23 & lab dated after the last CGM reading set to missing \\
+AI-READI & 07e continuous, Non-insulin T2D & log C-peptide & 429 & 25 & lab dated after the last CGM reading set to missing \\
+AI-READI & 07e continuous, Non-insulin T2D & HbA1c (sanity) & 425 & 29 & lab dated after the last CGM reading set to missing \\
+AI-READI & 07e profiles, Insulin-treated T2D & C1 to C3 & 160 & 0 & missing inputs imputed (iterative imputation fit on the training fold); labs after the last CGM reading set to missing \\
+AI-READI & 07e profiles, Insulin-treated T2D & input: Age & 160 & 0 & imputed, not excluded \\
+AI-READI & 07e profiles, Insulin-treated T2D & input: BMI & 159 & $<$5 & imputed, not excluded \\
+AI-READI & 07e profiles, Insulin-treated T2D & input: HbA1c & 151 & 9 & imputed, not excluded \\
+AI-READI & 07e profiles, Insulin-treated T2D & input: C-peptide & 152 & 8 & imputed, not excluded \\
+AI-READI & 07e profiles, Insulin-treated T2D & input: Triglyceride-to-HDL ratio & 152 & 8 & imputed, not excluded \\
+AI-READI & 07e profiles, Insulin-treated T2D & input: Waist-to-hip ratio & 158 & $<$5 & imputed, not excluded \\
+AI-READI & 07e continuous, Insulin-treated T2D & BMI & 159 & $<$5 & missing at baseline \\
+AI-READI & 07e continuous, Insulin-treated T2D & log TG & 152 & 8 & lab dated after the last CGM reading set to missing \\
+AI-READI & 07e continuous, Insulin-treated T2D & HDL & 152 & 8 & lab dated after the last CGM reading set to missing \\
+AI-READI & 07e continuous, Insulin-treated T2D & log TG/HDL & 152 & 8 & lab dated after the last CGM reading set to missing \\
+AI-READI & 07e continuous, Insulin-treated T2D & log C-peptide & 152 & 8 & lab dated after the last CGM reading set to missing \\
+AI-READI & 07e continuous, Insulin-treated T2D & HbA1c (sanity) & 151 & 9 & lab dated after the last CGM reading set to missing \\
+GRADE & Profiles (step 3 comparison and step 3b replication), primary (three non-insulin arms) & C1 to C3 & 1170 & 0 & $>$= 5 valid CGM days; missing inputs imputed \\
+GRADE & Profiles, primary (three non-insulin arms) & input: Age & 1170 & 0 & imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit) \\
+GRADE & Profiles, primary (three non-insulin arms) & input: BMI & 1169 & $<$5 & imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit) \\
+GRADE & Profiles, primary (three non-insulin arms) & input: HbA1c & 1168 & $<$5 & imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit) \\
+GRADE & Profiles, primary (three non-insulin arms) & input: C-peptide & 844 & 326 & imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit) \\
+GRADE & Profiles, primary (three non-insulin arms) & input: Triglyceride-to-HDL ratio & 879 & 291 & imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit) \\
+GRADE & Profiles, primary (three non-insulin arms) & input: Waist-to-hip ratio & 1161 & 9 & imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit) \\
+GRADE & Profiles (step 3 comparison and step 3b replication), glargine & C1 to C3 & 340 & 0 & $>$= 5 valid CGM days; missing inputs imputed \\
+GRADE & Profiles, glargine & input: Age & 340 & 0 & imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit) \\
+GRADE & Profiles, glargine & input: BMI & 340 & 0 & imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit) \\
+GRADE & Profiles, glargine & input: HbA1c & 338 & $<$5 & imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit) \\
+GRADE & Profiles, glargine & input: C-peptide & 259 & 81 & imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit) \\
+GRADE & Profiles, glargine & input: Triglyceride-to-HDL ratio & 266 & 74 & imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit) \\
+GRADE & Profiles, glargine & input: Waist-to-hip ratio & 338 & $<$5 & imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit) \\
+GRADE & Complete-case sensitivity, primary & C1 to C3 and core replication estimates & 836 & 334 & all six profile inputs observed (labs within 60 days of CGM; waist-to-hip from the nearest annual visit) \\
+GRADE & Continuous targets, primary, arms pooled & BMI & 1169 & $<$5 & BMI at the CGM visit \\
+GRADE & Continuous targets, primary, arms pooled & log TG & 879 & 291 & labs within 60 days of CGM; waist-to-hip from the nearest annual visit \\
+GRADE & Continuous targets, primary, arms pooled & HDL & 879 & 291 & labs within 60 days of CGM; waist-to-hip from the nearest annual visit \\
+GRADE & Continuous targets, primary, arms pooled & log TG/HDL & 879 & 291 & labs within 60 days of CGM; waist-to-hip from the nearest annual visit \\
+GRADE & Continuous targets, primary, arms pooled & log C-peptide & 844 & 326 & labs within 60 days of CGM; waist-to-hip from the nearest annual visit \\
+GRADE & Continuous targets, primary, arms pooled & HbA1c (sanity) & 1168 & $<$5 & labs within 60 days of CGM; waist-to-hip from the nearest annual visit \\
+GRADE & Continuous targets, primary, Glimepiride & BMI & 358 & 0 & BMI at the CGM visit \\
+GRADE & Continuous targets, primary, Glimepiride & log TG & 269 & 89 & labs within 60 days of CGM; waist-to-hip from the nearest annual visit \\
+GRADE & Continuous targets, primary, Glimepiride & HDL & 269 & 89 & labs within 60 days of CGM; waist-to-hip from the nearest annual visit \\
+GRADE & Continuous targets, primary, Glimepiride & log TG/HDL & 269 & 89 & labs within 60 days of CGM; waist-to-hip from the nearest annual visit \\
+GRADE & Continuous targets, primary, Glimepiride & log C-peptide & 259 & 99 & labs within 60 days of CGM; waist-to-hip from the nearest annual visit \\
+GRADE & Continuous targets, primary, Glimepiride & HbA1c (sanity) & 357 & $<$5 & labs within 60 days of CGM; waist-to-hip from the nearest annual visit \\
+GRADE & Continuous targets, primary, Liraglutide & BMI & 422 & 0 & BMI at the CGM visit \\
+GRADE & Continuous targets, primary, Liraglutide & log TG & 318 & 104 & labs within 60 days of CGM; waist-to-hip from the nearest annual visit \\
+GRADE & Continuous targets, primary, Liraglutide & HDL & 318 & 104 & labs within 60 days of CGM; waist-to-hip from the nearest annual visit \\
+GRADE & Continuous targets, primary, Liraglutide & log TG/HDL & 318 & 104 & labs within 60 days of CGM; waist-to-hip from the nearest annual visit \\
+GRADE & Continuous targets, primary, Liraglutide & log C-peptide & 308 & 114 & labs within 60 days of CGM; waist-to-hip from the nearest annual visit \\
+GRADE & Continuous targets, primary, Liraglutide & HbA1c (sanity) & 422 & 0 & labs within 60 days of CGM; waist-to-hip from the nearest annual visit \\
+GRADE & Continuous targets, primary, Sitagliptin & BMI & 389 & $<$5 & BMI at the CGM visit \\
+GRADE & Continuous targets, primary, Sitagliptin & log TG & 292 & 98 & labs within 60 days of CGM; waist-to-hip from the nearest annual visit \\
+GRADE & Continuous targets, primary, Sitagliptin & HDL & 292 & 98 & labs within 60 days of CGM; waist-to-hip from the nearest annual visit \\
+GRADE & Continuous targets, primary, Sitagliptin & log TG/HDL & 292 & 98 & labs within 60 days of CGM; waist-to-hip from the nearest annual visit \\
+GRADE & Continuous targets, primary, Sitagliptin & log C-peptide & 277 & 113 & labs within 60 days of CGM; waist-to-hip from the nearest annual visit \\
+GRADE & Continuous targets, primary, Sitagliptin & HbA1c (sanity) & 389 & $<$5 & labs within 60 days of CGM; waist-to-hip from the nearest annual visit \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\linewidth}\scriptsize
+AI-READI: laboratory values dated after the participant's last CGM reading are set to missing; healthy profiles use complete cases. GRADE: laboratory values within 60 days of CGM; waist-to-hip ratio from the nearest annual visit. Profile inputs are imputed (not excluded) except in complete-case analyses. Counts of 1 to 4 are shown as $<$5.
+\end{minipage}
+\end{table}
