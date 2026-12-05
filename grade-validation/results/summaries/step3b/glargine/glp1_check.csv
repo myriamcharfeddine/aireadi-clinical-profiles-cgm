@@ -1,0 +1,2 @@
+level,group,n,eta_squared,p_value,mean_cv_C1,mean_cv_C2,mean_cv_C3,n_C1,n_C2,n_C3
+by profile within arm,Glargine,340,0.03268130421194645,0.0014932508461337516,29.76627268224496,29.935058347337794,27.249663704856484,135,114,91

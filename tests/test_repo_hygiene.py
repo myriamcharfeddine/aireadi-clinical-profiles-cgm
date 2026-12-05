@@ -21,7 +21,7 @@ def repo_files(suffixes: tuple[str, ...] | None = None) -> list[Path]:
     return [p for p in files if suffixes is None or p.suffix in suffixes]
 
 
-TORCH_ALLOWED = {"cgm-autoencoder"}  # the GlucoBench autoencoder project; Paper 1 analyses stay torch-free
+TORCH_ALLOWED = {"cgm-autoencoder", "grade-validation"}  # autoencoder and GRADE projects; Paper 1 analyses stay torch-free
 
 
 def test_no_torch_import():

@@ -1,0 +1,12 @@
+{
+  "grade_to_aireadi": {
+    "C1": "C3",
+    "C2": "C1",
+    "C3": "C2"
+  },
+  "matched_distances": {
+    "GRADE C1 -> AI-READI C3": 1.0126494859699628,
+    "GRADE C2 -> AI-READI C1": 0.29460418324041027,
+    "GRADE C3 -> AI-READI C2": 1.1832160061628094
+  }
+}

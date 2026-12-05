@@ -1,0 +1,190 @@
+{
+  "primary_c1c3": {
+    "n": 1170,
+    "inputs": [
+      "participants_age",
+      "bmi_baseline",
+      "hba1c_percent_baseline",
+      "c_peptide_ngml_baseline",
+      "tg_hdl_ratio",
+      "waist_to_hip_ratio_baseline"
+    ],
+    "k": 3,
+    "arms": [
+      "Glimepiride",
+      "Liraglutide",
+      "Sitagliptin"
+    ],
+    "complete_cases": false,
+    "reference_sizes_by_arm": {
+      "Glimepiride": {
+        "C1": 141,
+        "C2": 110,
+        "C3": 107
+      },
+      "Liraglutide": {
+        "C1": 150,
+        "C2": 178,
+        "C3": 94
+      },
+      "Sitagliptin": {
+        "C1": 134,
+        "C2": 145,
+        "C3": 111
+      }
+    },
+    "reference_log_transformed": [
+      "hba1c_percent_baseline",
+      "c_peptide_ngml_baseline",
+      "tg_hdl_ratio"
+    ]
+  },
+  "glargine_c1c3": {
+    "n": 340,
+    "inputs": [
+      "participants_age",
+      "bmi_baseline",
+      "hba1c_percent_baseline",
+      "c_peptide_ngml_baseline",
+      "tg_hdl_ratio",
+      "waist_to_hip_ratio_baseline"
+    ],
+    "k": 3,
+    "arms": [
+      "Glargine"
+    ],
+    "complete_cases": false,
+    "reference_sizes_by_arm": {
+      "Glargine": {
+        "C1": 169,
+        "C2": 133,
+        "C3": 38
+      }
+    },
+    "reference_log_transformed": [
+      "hba1c_percent_baseline",
+      "c_peptide_ngml_baseline",
+      "tg_hdl_ratio"
+    ]
+  },
+  "sens_no_whr": {
+    "n": 1170,
+    "inputs": [
+      "participants_age",
+      "bmi_baseline",
+      "hba1c_percent_baseline",
+      "c_peptide_ngml_baseline",
+      "tg_hdl_ratio"
+    ],
+    "k": 3,
+    "arms": [
+      "Glimepiride",
+      "Liraglutide",
+      "Sitagliptin"
+    ],
+    "complete_cases": false,
+    "reference_sizes_by_arm": {
+      "Glimepiride": {
+        "C1": 136,
+        "C2": 127,
+        "C3": 95
+      },
+      "Liraglutide": {
+        "C1": 196,
+        "C2": 138,
+        "C3": 88
+      },
+      "Sitagliptin": {
+        "C1": 175,
+        "C2": 114,
+        "C3": 101
+      }
+    },
+    "reference_log_transformed": [
+      "hba1c_percent_baseline",
+      "c_peptide_ngml_baseline",
+      "tg_hdl_ratio"
+    ]
+  },
+  "sens_complete_cases": {
+    "n": 836,
+    "inputs": [
+      "participants_age",
+      "bmi_baseline",
+      "hba1c_percent_baseline",
+      "c_peptide_ngml_baseline",
+      "tg_hdl_ratio",
+      "waist_to_hip_ratio_baseline"
+    ],
+    "k": 3,
+    "arms": [
+      "Glimepiride",
+      "Liraglutide",
+      "Sitagliptin"
+    ],
+    "complete_cases": true,
+    "reference_sizes_by_arm": {
+      "Glimepiride": {
+        "C1": 90,
+        "C2": 97,
+        "C3": 70
+      },
+      "Liraglutide": {
+        "C1": 92,
+        "C2": 148,
+        "C3": 66
+      },
+      "Sitagliptin": {
+        "C1": 68,
+        "C2": 121,
+        "C3": 84
+      }
+    },
+    "reference_log_transformed": [
+      "hba1c_percent_baseline",
+      "c_peptide_ngml_baseline",
+      "tg_hdl_ratio"
+    ]
+  },
+  "secondary_ahlqvist": {
+    "n": 1170,
+    "inputs": [
+      "ahlqvist_age_dx",
+      "ahlqvist_bmi",
+      "ahlqvist_hba1c",
+      "ahlqvist_homa_b_cp",
+      "ahlqvist_homa_ir_cp"
+    ],
+    "k": 4,
+    "arms": [
+      "Glimepiride",
+      "Liraglutide",
+      "Sitagliptin"
+    ],
+    "complete_cases": false,
+    "reference_sizes_by_arm": {
+      "Glimepiride": {
+        "C1": 105,
+        "C2": 82,
+        "C3": 82,
+        "C4": 89
+      },
+      "Liraglutide": {
+        "C1": 133,
+        "C2": 93,
+        "C3": 90,
+        "C4": 106
+      },
+      "Sitagliptin": {
+        "C1": 109,
+        "C2": 80,
+        "C3": 98,
+        "C4": 103
+      }
+    },
+    "reference_log_transformed": [
+      "ahlqvist_homa_b_cp",
+      "ahlqvist_homa_ir_cp"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "variant": "primary",
+  "sources": [
+    "colas",
+    "hall",
+    "broll"
+  ],
+  "device": "cuda",
+  "n_train_days": 660,
+  "n_val_days": 125,
+  "n_train_participants": 229,
+  "n_val_participants": 41,
+  "norm_stats": {
+    "mean_mgdl": 104.71959237920203,
+    "sd_mgdl": 27.872303958324107,
+    "sd_ddof": 1,
+    "n_train_observed_values": 61695
+  },
+  "epochs_run": 149,
+  "best_epoch": 129,
+  "best_val_masked_mse": 0.0540928231986465,
+  "trivial_baseline_val_masked_mse": 0.6838298439979553,
+  "ratio_model_to_baseline": 0.07910275293397145,
+  "val_rmse_mgdl": 6.4825025132041985,
+  "trivial_baseline_val_rmse_mgdl": 23.048724390217195,
+  "n_parameters": 203073,
+  "training_time_seconds": 3.921885418000329,
+  "beats_trivial_baseline": true
+}
