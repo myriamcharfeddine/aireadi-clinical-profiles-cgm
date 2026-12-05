@@ -193,3 +193,22 @@ CI_MARKER_SIZE = 7
 Y_HEADROOM_FRACTION = 0.38
 Y_FOOT_FRACTION = 0.06
 FIG5_LABEL_WRAP = 16
+
+# ---------- December review additions (scripts/07_review_additions.py; PREREGISTRATION.md rows of 2026-12-05 after review) ----------
+REVIEW_DIR = WORK_DIR / "review"
+REVIEW_SETS = ("F0", "F1a", "F1", "F2", "F3", "F3a")           # F1a device-report metrics, F3a = F1a + F2
+REVIEW_PAPER1_MODULE_07E = "07e_embedding_comparison_by_stratum"   # device-report preprocessing and classifier, imported read-only
+REVIEW_CONTRASTS = (("F3", "F1"), ("F3a", "F1a"), ("F2", "F1"), ("F2", "F0"))
+TBR_SEVERE_MGDL = 54.0                                          # TBR < 54 mg/dL over all valid 15-minute readings of the full record
+TBR_SEVERE_COLUMN = "tbr_54_pct"
+REVIEW_CHECK_TOLERANCE = 1e-9                                   # recomputed TBR < 70 and step 3 per-fold values must match
+ARM_MIN_ANALYZABLE_N = 200                                      # continuous targets reported per arm only at or above this n
+REVIEW_JOBS = 10
+REVIEW_THREADS = "1"
+CORE_REPLICATION = {   # statistic in claims_statistics.csv or reverse_clinical_eta.csv: label
+    "reverse ARI": "ARI, CGM groups vs profiles",
+    "eta hba1c_percent_baseline": "HbA1c eta squared across CGM groups",
+    "R2 CGM to hba1c_percent_baseline": "R² CGM features to HbA1c",
+    "gain HbA1c plus CGM over HbA1c: macro_auroc": "Macro AUROC gain, HbA1c + CGM over HbA1c",
+}
+PAPER1_PAPER_RESULTS = PAPER1_DIR / "grade-validation" / "results"   # aggregate copies shared with the paper repository

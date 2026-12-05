@@ -1,0 +1,40 @@
+cohort,branch,target,n_analyzable,n_missing,rule
+GRADE,"Profiles (step 3 comparison and step 3b replication), primary (three non-insulin arms)",C1 to C3,1170,0,>= 5 valid CGM days; missing inputs imputed
+GRADE,"Profiles, primary (three non-insulin arms)",input: Age,1170,0,"imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit)"
+GRADE,"Profiles, primary (three non-insulin arms)",input: BMI,1169,<5,"imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit)"
+GRADE,"Profiles, primary (three non-insulin arms)",input: HbA1c,1168,<5,"imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit)"
+GRADE,"Profiles, primary (three non-insulin arms)",input: C-peptide,844,326,"imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit)"
+GRADE,"Profiles, primary (three non-insulin arms)",input: Triglyceride-to-HDL ratio,879,291,"imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit)"
+GRADE,"Profiles, primary (three non-insulin arms)",input: Waist-to-hip ratio,1161,9,"imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit)"
+GRADE,"Profiles (step 3 comparison and step 3b replication), glargine",C1 to C3,340,0,>= 5 valid CGM days; missing inputs imputed
+GRADE,"Profiles, glargine",input: Age,340,0,"imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit)"
+GRADE,"Profiles, glargine",input: BMI,340,0,"imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit)"
+GRADE,"Profiles, glargine",input: HbA1c,338,<5,"imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit)"
+GRADE,"Profiles, glargine",input: C-peptide,259,81,"imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit)"
+GRADE,"Profiles, glargine",input: Triglyceride-to-HDL ratio,266,74,"imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit)"
+GRADE,"Profiles, glargine",input: Waist-to-hip ratio,338,<5,"imputed, not excluded (labs within 60 days of CGM; waist-to-hip from the nearest annual visit)"
+GRADE,"Complete-case sensitivity, primary",C1 to C3 and core replication estimates,836,334,all six profile inputs observed (labs within 60 days of CGM; waist-to-hip from the nearest annual visit)
+GRADE,"Continuous targets, primary, arms pooled",BMI,1169,<5,BMI at the CGM visit
+GRADE,"Continuous targets, primary, arms pooled",log TG,879,291,labs within 60 days of CGM; waist-to-hip from the nearest annual visit
+GRADE,"Continuous targets, primary, arms pooled",HDL,879,291,labs within 60 days of CGM; waist-to-hip from the nearest annual visit
+GRADE,"Continuous targets, primary, arms pooled",log TG/HDL,879,291,labs within 60 days of CGM; waist-to-hip from the nearest annual visit
+GRADE,"Continuous targets, primary, arms pooled",log C-peptide,844,326,labs within 60 days of CGM; waist-to-hip from the nearest annual visit
+GRADE,"Continuous targets, primary, arms pooled",HbA1c (sanity),1168,<5,labs within 60 days of CGM; waist-to-hip from the nearest annual visit
+GRADE,"Continuous targets, primary, Glimepiride",BMI,358,0,BMI at the CGM visit
+GRADE,"Continuous targets, primary, Glimepiride",log TG,269,89,labs within 60 days of CGM; waist-to-hip from the nearest annual visit
+GRADE,"Continuous targets, primary, Glimepiride",HDL,269,89,labs within 60 days of CGM; waist-to-hip from the nearest annual visit
+GRADE,"Continuous targets, primary, Glimepiride",log TG/HDL,269,89,labs within 60 days of CGM; waist-to-hip from the nearest annual visit
+GRADE,"Continuous targets, primary, Glimepiride",log C-peptide,259,99,labs within 60 days of CGM; waist-to-hip from the nearest annual visit
+GRADE,"Continuous targets, primary, Glimepiride",HbA1c (sanity),357,<5,labs within 60 days of CGM; waist-to-hip from the nearest annual visit
+GRADE,"Continuous targets, primary, Liraglutide",BMI,422,0,BMI at the CGM visit
+GRADE,"Continuous targets, primary, Liraglutide",log TG,318,104,labs within 60 days of CGM; waist-to-hip from the nearest annual visit
+GRADE,"Continuous targets, primary, Liraglutide",HDL,318,104,labs within 60 days of CGM; waist-to-hip from the nearest annual visit
+GRADE,"Continuous targets, primary, Liraglutide",log TG/HDL,318,104,labs within 60 days of CGM; waist-to-hip from the nearest annual visit
+GRADE,"Continuous targets, primary, Liraglutide",log C-peptide,308,114,labs within 60 days of CGM; waist-to-hip from the nearest annual visit
+GRADE,"Continuous targets, primary, Liraglutide",HbA1c (sanity),422,0,labs within 60 days of CGM; waist-to-hip from the nearest annual visit
+GRADE,"Continuous targets, primary, Sitagliptin",BMI,389,<5,BMI at the CGM visit
+GRADE,"Continuous targets, primary, Sitagliptin",log TG,292,98,labs within 60 days of CGM; waist-to-hip from the nearest annual visit
+GRADE,"Continuous targets, primary, Sitagliptin",HDL,292,98,labs within 60 days of CGM; waist-to-hip from the nearest annual visit
+GRADE,"Continuous targets, primary, Sitagliptin",log TG/HDL,292,98,labs within 60 days of CGM; waist-to-hip from the nearest annual visit
+GRADE,"Continuous targets, primary, Sitagliptin",log C-peptide,277,113,labs within 60 days of CGM; waist-to-hip from the nearest annual visit
+GRADE,"Continuous targets, primary, Sitagliptin",HbA1c (sanity),389,<5,labs within 60 days of CGM; waist-to-hip from the nearest annual visit

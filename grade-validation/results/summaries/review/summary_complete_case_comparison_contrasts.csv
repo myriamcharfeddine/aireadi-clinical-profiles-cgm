@@ -1,0 +1,13 @@
+analysis,metric,contrast,n_repeats,median,p2_5,p97_5,share_above_0,share_above_0_03,share_above_0_02
+primary_c1c3,per-fold-mean balanced accuracy,F2 vs F1,20,-0.0126799704550035,-0.0287820528058947,0.000386280506687,0.05,0.0,
+primary_c1c3,per-fold-mean balanced accuracy,F3 vs F1,20,-0.004954055427299,-0.0147380755965116,0.0192768575968258,0.25,0.0,
+primary_c1c3,per-fold-mean balanced accuracy,F2 vs F0,20,0.0328309534810643,0.0216681993525456,0.0600703473579081,1.0,0.65,
+primary_c1c3,per-fold-mean balanced accuracy,F2_hallbroll vs F1,20,-0.0096154247187931,-0.0270204732207028,0.0031275720413617,0.1,0.0,
+primary_c1c3,per-fold-mean balanced accuracy,F3_hallbroll vs F1,20,-0.0074594829084887,-0.0192608147147012,0.0116821193417688,0.3,0.0,
+primary_c1c3,per-fold-mean balanced accuracy,F2_hallbroll vs F0,20,0.037245549597025,0.0284108462239897,0.0566704418748061,1.0,0.95,
+sens_complete_cases,per-fold-mean balanced accuracy,F2 vs F1,20,-0.0131491635005142,-0.0375683449692368,0.0025780979495659,0.1,0.0,
+sens_complete_cases,per-fold-mean balanced accuracy,F3 vs F1,20,-0.0042213389410808,-0.0284067862558774,0.0172185465387621,0.3,0.0,
+sens_complete_cases,per-fold-mean balanced accuracy,F2 vs F0,20,0.023169920184601,0.0072731752898543,0.0454618491752683,1.0,0.15,
+sens_complete_cases,per-fold-mean balanced accuracy,F2_hallbroll vs F1,20,-0.0166466123973462,-0.0383002610416289,0.0074122975349998,0.1,0.0,
+sens_complete_cases,per-fold-mean balanced accuracy,F3_hallbroll vs F1,20,-0.0044622772388211,-0.0160418068911917,0.020251110179306,0.35,0.0,
+sens_complete_cases,per-fold-mean balanced accuracy,F2_hallbroll vs F0,20,0.0196070946543328,-0.006568208553207,0.0391599219849104,0.8,0.4,

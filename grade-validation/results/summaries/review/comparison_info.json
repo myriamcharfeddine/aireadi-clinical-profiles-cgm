@@ -1,0 +1,11 @@
+{
+  "n": 1170,
+  "step3_max_abs_difference": {
+    "balanced_accuracy": 5.551115123125783e-17,
+    "ba_Glimepiride": 5.551115123125783e-17,
+    "ba_Liraglutide": 5.551115123125783e-17,
+    "ba_Sitagliptin": 5.551115123125783e-17
+  },
+  "continuous_max_abs_difference": 9.86623976961809e-17,
+  "tbr_54_median": 0.0
+}

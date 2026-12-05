@@ -18,6 +18,10 @@ data file types.
 - `scripts/04_comparison.py`: pre-registered F0 to F3 comparison, 20 repeats x 5 folds, profiles refit and aligned per fold.
 - `scripts/05_paper1_replication.py`: Paper 1's forward, reverse, prediction and temporal analyses with Paper 1's code.
 - `scripts/06_paper_outputs.py`: profile matching for presentation, Figures 4 and 5, Tables S3 to S5.
+- `scripts/07_review_additions.py`: December review additions (PREREGISTRATION.md rows of 2026-12-05 after review): device-report
+  baseline F1a and F3a in the primary comparison, per-arm profile prediction and continuous targets, core replication estimates in
+  complete cases, Table S4 without the replication verdicts, and the GRADE rows of the target-specific n table. Reuses scripts 04 to 06
+  and Paper 1 analysis 07e by import; F0 to F3 are checked to reproduce step 3 fold by fold.
 
 Set `CGM_ROOT` (the folder holding `Data/`, `cgm-autoencoder/` and `paper1-clinical-profiles/`), then run the
 scripts in order from this folder. paper1-clinical-profiles and cgm-autoencoder are imported read-only.

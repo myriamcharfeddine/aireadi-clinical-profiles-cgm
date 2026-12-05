@@ -1,0 +1,15 @@
+{
+  "n": 836,
+  "n_train": 592,
+  "profile_sizes": {
+    "C1": 354,
+    "C2": 245,
+    "C3": 237
+  },
+  "cgm_train_group_sizes": [
+    177,
+    270,
+    145
+  ],
+  "min_train_group_ok": true
+}
