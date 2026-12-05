@@ -204,7 +204,7 @@ def figure_1(g: dict) -> dict:
              c, bold_first=True)
     pr = box(ax, x, 0.29, w, 0.085, f"Prediction of profiles and clinical variables\n{CFG.prediction.n_folds}-fold cross-validation x {CFG.prediction.n_repeats} repeats"
              f"\n(evaluated on held-out folds)", c, held_out=True)
-    tw = box(ax, x, 0.155, w, 0.085, f"Temporal windows: {v['temporal']}\ntwo 3-day windows; CGM groups fit on window A\ntraining participants, held-out agreement", c, held_out=True)
+    tw = box(ax, x, 0.17, w, 0.045, f"{v['temporal']} with two 3-day windows", c)
     for a_, b_ in ((b1, b2), (b2, b3), (p1, p2)):
         arrow(ax, a_, b_)
     arrow(ax, b3, p1)
